@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Google Maps on Rails</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Google Maps on Rails" href="https://www.akuaku.org/2005/04/google-maps-on-rails/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Google Maps on Rails" href="https://www.akuaku.org/2005/04/google-maps-on-rails.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:10Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2005/04/google-maps-on-rails/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Ch.Srinivas Reddy commented on &#39;Google Maps on Rails&#39;</title>
+			<link rel="alternate" type="text/html" title="Instead of loading the API from http://maps.google.com/apis, you load the common loader from http://www.google.com/jsapi. You can pass your existing Google..." href="https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7ca970b#comment-6a00d834581abf69e201157202f7ca970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f7ca970b</id>
+			<published>2009-07-14T13:34:11Z</published>
+			<updated>2009-07-14T13:34:11Z</updated>
+			<author>
+				<name>Ch.Srinivas Reddy</name>
+                
+			</author>
+			<summary>Instead of loading the API from http://maps.google.com/apis, you load the common loader from http://www.google.com/jsapi. You can pass your existing Google...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2005/04/google-maps-on-rails.html">&lt;p&gt;Instead of loading the API from &lt;a href=&quot;http://maps.google.com/apis,&quot; rel=&quot;nofollow&quot;&gt;http://maps.google.com/apis,&lt;/a&gt; you load the common loader from &lt;a href=&quot;http://www.google.com/jsapi.&quot; rel=&quot;nofollow&quot;&gt;http://www.google.com/jsapi.&lt;/a&gt; You can pass your existing Google Maps API key to this URL:&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>dav commented on &#39;Google Maps on Rails&#39;</title>
+			<link rel="alternate" type="text/html" title="Oh yeah, this is waaaaaay out of date. Check out O&#39;Reilly&#39;s Google Map Hacks book if you want something a..." href="https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7c9970b#comment-6a00d834581abf69e201157202f7c9970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f7c9970b</id>
+			<published>2009-07-14T13:34:11Z</published>
+			<updated>2009-07-14T13:34:11Z</updated>
+			<author>
+				<name>dav</name>
+                
+			</author>
+			<summary>Oh yeah, this is waaaaaay out of date. Check out O&#39;Reilly&#39;s Google Map Hacks book if you want something a...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2005/04/google-maps-on-rails.html">&lt;p&gt;Oh yeah, this is waaaaaay out of date. Check out O&amp;#39;Reilly&amp;#39;s Google Map Hacks book if you want something a bit more up to date. Or just go straight to the Google Map API.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>JasonBelec commented on &#39;Google Maps on Rails&#39;</title>
+			<link rel="alternate" type="text/html" title="This tip looks worthwhile. I&#39;m trying to play around with this stuff to get me going. However with the code..." href="https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7c4970b#comment-6a00d834581abf69e201157202f7c4970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f7c4970b</id>
+			<published>2009-07-14T13:34:10Z</published>
+			<updated>2009-07-14T13:34:10Z</updated>
+			<author>
+				<name>JasonBelec</name>
+                
+			</author>
+			<summary>This tip looks worthwhile. I&#39;m trying to play around with this stuff to get me going. However with the code...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2005/04/google-maps-on-rails.html">&lt;p&gt;This tip looks worthwhile. I&amp;#39;m trying to play around with this stuff to get me going. However with the code supplied, at least on the latest rails updates, I can&amp;#39;t seem to get the map to appear. Is it just because this is a little out of date? Or am I missing the obvious?&lt;/p&gt;
+
+&lt;p&gt;Thanks for any help clearing this up.&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

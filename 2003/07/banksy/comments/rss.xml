@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on banksy</title>
+		<link>https://www.akuaku.org/2003/07/banksy.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/07/banksy/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:50 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>donna commented on &#39;banksy&#39;</title>
+			<link>https://www.akuaku.org/2003/07/banksy.html?cid=6a00d834581abf69e201157202fb9b970b#comment-6a00d834581abf69e201157202fb9b970b</link>
+			<dc:creator>donna</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/07/banksy.html?cid=6a00d834581abf69e201157202fb9b970b#comment-6a00d834581abf69e201157202fb9b970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:51 -0700</pubDate>
+			<description>&lt;p&gt;heyy, i wos jus looking stuff up on banksy, only came across his stuff recently and i love it!aww man im really gettin into it, but jus thought id say hi..&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>maxx commented on &#39;banksy&#39;</title>
+			<link>https://www.akuaku.org/2003/07/banksy.html?cid=6a00d834581abf69e201157202fb8c970b#comment-6a00d834581abf69e201157202fb8c970b</link>
+			<dc:creator>maxx</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/07/banksy.html?cid=6a00d834581abf69e201157202fb8c970b#comment-6a00d834581abf69e201157202fb8c970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:51 -0700</pubDate>
+			<description>&lt;p&gt;yes banksy is the most amazing artist/activist i have ever come across. he has a couple books out one is called &amp;quot;banging your head against the wall&amp;quot; and the other &amp;quot;existentialism&amp;quot; his art is so amazing it makes me feel wrong to think of myself as a stencil graffiti artist .his awesome messages amazing detail and the size placement of his paintings really is enough to change the world&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

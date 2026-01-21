@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on FOO Camp 2004</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on FOO Camp 2004" href="https://www.akuaku.org/2004/09/foo-camp-2004/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="FOO Camp 2004" href="https://www.akuaku.org/2004/09/foo-camp-2004.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:35:13Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2004/09/foo-camp-2004/comments/atom.xml/</id>
+    
+		<entry>
+			<title>mikel_maron commented on &#39;FOO Camp 2004&#39;</title>
+			<link rel="alternate" type="text/html" title="hey Dav, How do all you guys snaggle the sweet invites to foo camp? With all these geowankers in town,..." href="https://www.akuaku.org/2004/09/foo-camp-2004.html?cid=6a00d834581abf69e201157202fda1970b#comment-6a00d834581abf69e201157202fda1970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202fda1970b</id>
+			<published>2009-07-14T13:35:13Z</published>
+			<updated>2009-07-14T13:35:13Z</updated>
+			<author>
+				<name>mikel_maron</name>
+                <uri>http://radio.weblogs.com/0100875/</uri>
+			</author>
+			<summary>hey Dav, How do all you guys snaggle the sweet invites to foo camp? With all these geowankers in town,...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2004/09/foo-camp-2004.html">&lt;p&gt;hey Dav,&lt;/p&gt;
+
+&lt;p&gt;How do all you guys snaggle the sweet invites to foo camp?&lt;/p&gt;
+
+&lt;p&gt;With all these geowankers in town, we all should have a meetup one of these days. I am in SF for a post-burningman visit myself.&lt;/p&gt;
+
+&lt;p&gt;see ya&lt;br /&gt;
+Mikel&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

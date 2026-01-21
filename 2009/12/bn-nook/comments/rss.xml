@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on B&amp;N Nook</title>
+		<link>https://www.akuaku.org/2009/12/bn-nook.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2009/12/bn-nook/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Mon, 14 Dec 2009 09:04:22 -0800</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>dav commented on &#39;B&amp;N Nook&#39;</title>
+			<link>https://www.akuaku.org/2009/12/bn-nook.html?cid=6a00d834581abf69e20120a7652cad970b#comment-6a00d834581abf69e20120a7652cad970b</link>
+			<dc:creator>dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2009/12/bn-nook.html?cid=6a00d834581abf69e20120a7652cad970b#comment-6a00d834581abf69e20120a7652cad970b</guid>
+			<pubDate>Thu, 27 May 2010 10:27:55 -0700</pubDate>
+			<description>&lt;p&gt;The page turn lag is definitely noticeable, but I got used to it pretty quick. i actually didn&amp;#39;t compare that to the kindle yet. Is there a big difference?&lt;/p&gt;
+
+&lt;p&gt;Where the lag -does- suck though, is when the Nook somehow forgets what page you were on, so that when you reactivate it from sleep or off mode, you have to manually click forward a number of pages. This happened to me today and I was about 30 pages behind where I should have been. I started clicking faster than it updated and ended up way overshooting because even though it takes a second or two for each page turn, it was buffering all the clicks I was doing (like 3-4 a second).&lt;/p&gt;
+
+&lt;p&gt;This forgetting-what-page-you-are-on is by far the biggest annoyance for me because it happens quite often. I am assuming though that this will be fixed shortly by a software update.&lt;br /&gt;
+&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Bjorn commented on &#39;B&amp;N Nook&#39;</title>
+			<link>https://www.akuaku.org/2009/12/bn-nook.html?cid=6a00d834581abf69e20120a76521ab970b#comment-6a00d834581abf69e20120a76521ab970b</link>
+			<dc:creator>Bjorn</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2009/12/bn-nook.html?cid=6a00d834581abf69e20120a76521ab970b#comment-6a00d834581abf69e20120a76521ab970b</guid>
+			<pubDate>Fri, 18 Dec 2009 16:01:55 -0800</pubDate>
+			<description>&lt;p&gt;Hey Dav, definitely agree that the Nook is sleeker than the Kindle and Android is a big plus. What about the page turn lag? Also, any idea how easy software updates will be?&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

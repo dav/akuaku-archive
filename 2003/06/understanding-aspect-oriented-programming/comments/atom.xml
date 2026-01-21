@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Understanding Aspect Oriented Programming</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Understanding Aspect Oriented Programming" href="https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Understanding Aspect Oriented Programming" href="https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:52Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Toni Tran commented on &#39;Understanding Aspect Oriented Programming&#39;</title>
+			<link rel="alternate" type="text/html" title="Hey, I&#39;ve been reading up on blogging, and it&#39;s quite interesting. I saw some sites on how to begin, but..." href="https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming.html?cid=6a00d834581abf69e20115710e5081970c#comment-6a00d834581abf69e20115710e5081970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5081970c</id>
+			<published>2009-07-14T13:33:53Z</published>
+			<updated>2009-07-14T13:33:53Z</updated>
+			<author>
+				<name>Toni Tran</name>
+                
+			</author>
+			<summary>Hey, I&#39;ve been reading up on blogging, and it&#39;s quite interesting. I saw some sites on how to begin, but...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming.html">&lt;p&gt;Hey, I&amp;#39;ve been reading up on blogging, and it&amp;#39;s quite interesting.  I saw some sites on how to begin, but wanted to know, did you create your own blogging program or did you use something already created?  You and Sean&amp;#39;s.  I&amp;#39;m interested in blogging, how do I create my own, without having to use someone else&amp;#39;s program (so they don&amp;#39;t have access/control to my site)?&lt;/p&gt;
+
+&lt;p&gt;Thanks for the any info you can give me.  Plus - have a great time with Mie!&lt;/p&gt;
+
+&lt;p&gt;PS - Ellen and I are looking into creating our own spa software.  I can give you some sites that show the elements we&amp;#39;re interested in and what we&amp;#39;d want it to do.  Her brother is a programmer and says it would be easy to create the program we want and he&amp;#39;d do it for us for free, but if you could do it, we&amp;#39;d be willing to barter services, then we can give you and Mie services at our spa.  Imagine getting your foot massaged, getting a back massage and even regular facials for you and Mie.  Think about it and let&amp;#39;s talk when you get back (if you have time).  See ya soon.&lt;/p&gt;
+
+&lt;p&gt;TLo&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on mt hack: pageparser</title>
+		<link>https://www.akuaku.org/2003/04/mt-hack-pageparser.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/04/mt-hack-pageparser/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:35:03 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Dav commented on &#39;mt hack: pageparser&#39;</title>
+			<link>https://www.akuaku.org/2003/04/mt-hack-pageparser.html?cid=6a00d834581abf69e20115710e5920970c#comment-6a00d834581abf69e20115710e5920970c</link>
+			<dc:creator>Dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/04/mt-hack-pageparser.html?cid=6a00d834581abf69e20115710e5920970c#comment-6a00d834581abf69e20115710e5920970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:03 -0700</pubDate>
+			<description>&lt;p&gt;I think it is better to lead to a standard format for the links. I like the organizational aspect of that.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Danzig commented on &#39;mt hack: pageparser&#39;</title>
+			<link>https://www.akuaku.org/2003/04/mt-hack-pageparser.html?cid=6a00d834581abf69e20115710e591c970c#comment-6a00d834581abf69e20115710e591c970c</link>
+			<dc:creator>Danzig</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/04/mt-hack-pageparser.html?cid=6a00d834581abf69e20115710e591c970c#comment-6a00d834581abf69e20115710e591c970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:03 -0700</pubDate>
+			<description>&lt;p&gt;This is a little tangential, but all these links to the imdb on everybody&amp;#39;s blog is a bit of a pieve of mine.  I know how to look up a movie on imdb easily enough without a million bloggers&amp;#39; assistance.  Really, what you ought to be linking to is the official movie site, (which is almost always listed on imdb.)  I suppose that I know how to look that up on imdb.com, too, but it takes 4 or more steps.  But just in principle, shouldn&amp;#39;t the movie&amp;#39;s official site, and not the movie&amp;#39;s imdb entry be the Web page that &amp;quot;stands for&amp;quot; the movie?&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Dav Coleman commented on &#39;mt hack: pageparser&#39;</title>
+			<link>https://www.akuaku.org/2003/04/mt-hack-pageparser.html?cid=6a00d834581abf69e20115710e5918970c#comment-6a00d834581abf69e20115710e5918970c</link>
+			<dc:creator>Dav Coleman</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/04/mt-hack-pageparser.html?cid=6a00d834581abf69e20115710e5918970c#comment-6a00d834581abf69e20115710e5918970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:03 -0700</pubDate>
+			<description>&lt;p&gt;That&amp;#39;s the bug I fixed with verion 0.9.1&lt;/p&gt;
+
+&lt;p&gt;Sorry about that.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Jim commented on &#39;mt hack: pageparser&#39;</title>
+			<link>https://www.akuaku.org/2003/04/mt-hack-pageparser.html?cid=6a00d834581abf69e20115710e5917970c#comment-6a00d834581abf69e20115710e5917970c</link>
+			<dc:creator>Jim</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/04/mt-hack-pageparser.html?cid=6a00d834581abf69e20115710e5917970c#comment-6a00d834581abf69e20115710e5917970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:03 -0700</pubDate>
+			<description>&lt;p&gt;Hmm... I&amp;#39;m getting weirdness with this. When I click on the bookmarklet, I get the following:&lt;/p&gt;
+
+&lt;p&gt;Can&amp;#39;t use string (&amp;quot;3/8&amp;quot;) as a HASH ref while &amp;quot;strict refs&amp;quot; in use at lib/MT/App/CMS.pm line 637. &lt;/p&gt;
+
+&lt;p&gt;followed by:&lt;/p&gt;
+
+&lt;p&gt;MT::App::CMS=HASH(0x835290c) Reference found where even-sized list expected at extlib/Dav/MT/parser/parsers/IMDBParser.pm line 47.&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Go Carrboro!</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Go Carrboro!" href="https://www.akuaku.org/2002/07/go-carrboro/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Go Carrboro!" href="https://www.akuaku.org/2002/07/go-carrboro.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:34Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2002/07/go-carrboro/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Sean commented on &#39;Go Carrboro!&#39;</title>
+			<link rel="alternate" type="text/html" title="I like my coffee the way I like my women: bitter, cold and lifeless." href="https://www.akuaku.org/2002/07/go-carrboro.html?cid=6a00d834581abf69e20115710e4da7970c#comment-6a00d834581abf69e20115710e4da7970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e4da7970c</id>
+			<published>2009-07-14T13:33:34Z</published>
+			<updated>2009-07-14T13:33:34Z</updated>
+			<author>
+				<name>Sean</name>
+                <uri>http://www.cheesebikini.com/</uri>
+			</author>
+			<summary>I like my coffee the way I like my women: bitter, cold and lifeless.</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2002/07/go-carrboro.html">&lt;p&gt;I like my coffee the way I like my women: bitter, cold and lifeless.&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on Go Carrboro!</title>
+		<link>https://www.akuaku.org/2002/07/go-carrboro.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2002/07/go-carrboro/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:33:34 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Sean commented on &#39;Go Carrboro!&#39;</title>
+			<link>https://www.akuaku.org/2002/07/go-carrboro.html?cid=6a00d834581abf69e20115710e4da7970c#comment-6a00d834581abf69e20115710e4da7970c</link>
+			<dc:creator>Sean</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2002/07/go-carrboro.html?cid=6a00d834581abf69e20115710e4da7970c#comment-6a00d834581abf69e20115710e4da7970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:34 -0700</pubDate>
+			<description>&lt;p&gt;I like my coffee the way I like my women: bitter, cold and lifeless.&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

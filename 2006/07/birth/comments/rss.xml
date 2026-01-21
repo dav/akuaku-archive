@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on Birth</title>
+		<link>https://www.akuaku.org/2006/07/birth.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2006/07/birth/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:35:10 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Mie commented on &#39;Birth&#39;</title>
+			<link>https://www.akuaku.org/2006/07/birth.html?cid=6a00d834581abf69e20115710e59c3970c#comment-6a00d834581abf69e20115710e59c3970c</link>
+			<dc:creator>Mie</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/07/birth.html?cid=6a00d834581abf69e20115710e59c3970c#comment-6a00d834581abf69e20115710e59c3970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:10 -0700</pubDate>
+			<description>&lt;p&gt;Hi townxelliot,&lt;/p&gt;
+
+&lt;p&gt;I just happened to be reminiscing about the whole ordeal (strangely I miss it!!) and found your post. We&amp;#39;re in month 4 now, and Tesla is *so* cute and fun to be with. Whatever birth process, it all works out when the baby begins to see you as parents. However, birth is deep for the mom...I still go over the birth process and wonder about stuff. If your wife ever wants to email, feel free to have her emaail dav (dav will forward to me). &lt;/p&gt;
+
+&lt;p&gt;Hope all is well. Babies are the BEST!!&lt;br /&gt;
+m&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>townxelliot commented on &#39;Birth&#39;</title>
+			<link>https://www.akuaku.org/2006/07/birth.html?cid=6a00d834581abf69e20115710e59bf970c#comment-6a00d834581abf69e20115710e59bf970c</link>
+			<dc:creator>townxelliot</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/07/birth.html?cid=6a00d834581abf69e20115710e59bf970c#comment-6a00d834581abf69e20115710e59bf970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:10 -0700</pubDate>
+			<description>&lt;p&gt;Dear Dav,&lt;/p&gt;
+
+&lt;p&gt;Just wanted to say thanks for your honest and wise words about your daughter&amp;#39;s birth. My wife went through almost identical processes on the way to giving birth to our daughter (Madeleine). It&amp;#39;s hard work to start with, but fantastic hard work. Tesla is a great name, too. And your Rails stuff looks cool (I&amp;#39;m about to embark on getting Google Maps to play with Rails, so your code will hopefully get me started).&lt;/p&gt;
+
+&lt;p&gt;Best wishes to you and yours.&lt;br /&gt;
+Elliot Smith&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

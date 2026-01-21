@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on Standardize the Navigation</title>
+		<link>https://www.akuaku.org/2006/03/standardize-the-navigation.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2006/03/standardize-the-navigation/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Sep 2010 12:11:09 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Moxie Mouse commented on &#39;Standardize the Navigation&#39;</title>
+			<link>https://www.akuaku.org/2006/03/standardize-the-navigation.html?cid=6a00d834581abf69e20133f435aa09970b#comment-6a00d834581abf69e20133f435aa09970b</link>
+			<dc:creator>Moxie Mouse</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/03/standardize-the-navigation.html?cid=6a00d834581abf69e20133f435aa09970b#comment-6a00d834581abf69e20133f435aa09970b</guid>
+			<pubDate>Tue, 14 Sep 2010 12:11:10 -0700</pubDate>
+			<description>&lt;p&gt;Good catch.&lt;/p&gt;
+&lt;p&gt;And thanks for the comment about My Profile, My Blog, and Sign Out. I&amp;#39;ve gotten internal feedback about how that was confusing, but there was a real struggle to verbalize what the source of the problem was, and therefore, really hard for us to fix. Your statement about your profile being one of THE KEY concepts helps a lot.&lt;/p&gt;
+</description>
+		</item>
+		<item>
+			<title>Kokochi commented on &#39;Standardize the Navigation&#39;</title>
+			<link>https://www.akuaku.org/2006/03/standardize-the-navigation.html?cid=6a00d834581abf69e20133f435aa08970b#comment-6a00d834581abf69e20133f435aa08970b</link>
+			<dc:creator>Kokochi</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/03/standardize-the-navigation.html?cid=6a00d834581abf69e20133f435aa08970b#comment-6a00d834581abf69e20133f435aa08970b</guid>
+			<pubDate>Tue, 14 Sep 2010 12:11:10 -0700</pubDate>
+			<description>&lt;p&gt;I agree. I&amp;#39;ve basically clicked around to get to what I wanted. It took a while to realize the best (only?) way to edit an entry was from the blog itself vs. an edit page. I find myself going between the blog and the my comet page a lot, trying to figure out what links to what.&lt;/p&gt;
+</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

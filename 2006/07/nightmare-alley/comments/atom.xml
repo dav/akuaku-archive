@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Nightmare Alley</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Nightmare Alley" href="https://www.akuaku.org/2006/07/nightmare-alley/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Nightmare Alley" href="https://www.akuaku.org/2006/07/nightmare-alley.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:35:12Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2006/07/nightmare-alley/comments/atom.xml/</id>
+    
+		<entry>
+			<title>dav commented on &#39;Nightmare Alley&#39;</title>
+			<link rel="alternate" type="text/html" title="I found out that they were helping someone film a zombie movie. Can&#39;t wait to see it." href="https://www.akuaku.org/2006/07/nightmare-alley.html?cid=6a00d834581abf69e201157202fd84970b#comment-6a00d834581abf69e201157202fd84970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202fd84970b</id>
+			<published>2009-07-14T13:35:12Z</published>
+			<updated>2009-07-14T13:35:12Z</updated>
+			<author>
+				<name>dav</name>
+                <uri>http://AkuAku.org/</uri>
+			</author>
+			<summary>I found out that they were helping someone film a zombie movie. Can&#39;t wait to see it.</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/07/nightmare-alley.html">&lt;p&gt;I found out that they were helping someone film a zombie movie. Can&amp;#39;t wait to see it.&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

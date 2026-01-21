@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Test Driven Recruitment</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Test Driven Recruitment" href="https://www.akuaku.org/2008/04/test-driven-recruitment/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Test Driven Recruitment" href="https://www.akuaku.org/2008/04/test-driven-recruitment.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:50Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2008/04/test-driven-recruitment/comments/atom.xml/</id>
+    
+		<entry>
+			<title>dav commented on &#39;Test Driven Recruitment&#39;</title>
+			<link rel="alternate" type="text/html" title="Ha, thanks for the refactorings :) ...Although I&#39;d have to disagree with the second one, being clear trumps DRY in..." href="https://www.akuaku.org/2008/04/test-driven-recruitment.html?cid=6a00d834581abf69e201157202fb91970b#comment-6a00d834581abf69e201157202fb91970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202fb91970b</id>
+			<published>2009-07-14T13:34:51Z</published>
+			<updated>2009-07-14T13:34:51Z</updated>
+			<author>
+				<name>dav</name>
+                <uri>http://AkuAku.org/</uri>
+			</author>
+			<summary>Ha, thanks for the refactorings :) ...Although I&#39;d have to disagree with the second one, being clear trumps DRY in...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2008/04/test-driven-recruitment.html">&lt;p&gt;Ha, thanks for the refactorings :) ...Although I&amp;#39;d have to disagree with the second one, being clear trumps DRY in tests. First and third are dead on though. Yep, I&amp;#39;ll be at Rails Conf again, see you there!&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Tim Dysinger commented on &#39;Test Driven Recruitment&#39;</title>
+			<link rel="alternate" type="text/html" title="Hey dav, haven&#39;t talked to you in a while. See you at rails conf again ? http://github.com/dysinger/luminocity-interview/commit/46d7709438c8182f557c6776ccd04c6b9a4f95b8 http://github.com/dysinger/luminocity-interview/commit/46d7709438c8182f557c6776ccd04c6b9a4f95b8 http://github.com/dysinger/luminocity-interview/commit/9114168384d20134d9987cf1f7659a374d1babfc I..." href="https://www.akuaku.org/2008/04/test-driven-recruitment.html?cid=6a00d834581abf69e201157202fb8b970b#comment-6a00d834581abf69e201157202fb8b970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202fb8b970b</id>
+			<published>2009-07-14T13:34:50Z</published>
+			<updated>2009-07-14T13:34:50Z</updated>
+			<author>
+				<name>Tim Dysinger</name>
+                <uri>http://dysinger.net</uri>
+			</author>
+			<summary>Hey dav, haven&#39;t talked to you in a while. See you at rails conf again ? http://github.com/dysinger/luminocity-interview/commit/46d7709438c8182f557c6776ccd04c6b9a4f95b8 http://github.com/dysinger/luminocity-interview/commit/46d7709438c8182f557c6776ccd04c6b9a4f95b8 http://github.com/dysinger/luminocity-interview/commit/9114168384d20134d9987cf1f7659a374d1babfc I...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2008/04/test-driven-recruitment.html">&lt;p&gt;Hey dav,  haven&amp;#39;t talked to you in a while.  See you at rails conf again ?&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://github.com/dysinger/luminocity-interview/commit/46d7709438c8182f557c6776ccd04c6b9a4f95b8&quot; rel=&quot;nofollow&quot;&gt;http://github.com/dysinger/luminocity-interview/commit/46d7709438c8182f557c6776ccd04c6b9a4f95b8&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://github.com/dysinger/luminocity-interview/commit/46d7709438c8182f557c6776ccd04c6b9a4f95b8&quot; rel=&quot;nofollow&quot;&gt;http://github.com/dysinger/luminocity-interview/commit/46d7709438c8182f557c6776ccd04c6b9a4f95b8&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://github.com/dysinger/luminocity-interview/commit/9114168384d20134d9987cf1f7659a374d1babfc&quot; rel=&quot;nofollow&quot;&gt;http://github.com/dysinger/luminocity-interview/commit/9114168384d20134d9987cf1f7659a374d1babfc&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;I am not looking for work.  I just saw your post and thought it was fun.&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on party car</title>
+		<link>https://www.akuaku.org/2004/01/party-car.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2004/01/party-car/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:03 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Eddie commented on &#39;party car&#39;</title>
+			<link>https://www.akuaku.org/2004/01/party-car.html?cid=6a00d834581abf69e20115710e5236970c#comment-6a00d834581abf69e20115710e5236970c</link>
+			<dc:creator>Eddie</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2004/01/party-car.html?cid=6a00d834581abf69e20115710e5236970c#comment-6a00d834581abf69e20115710e5236970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:03 -0700</pubDate>
+			<description>&lt;p&gt;Party Car ruled! Next month, twice as many people, disco ball, smoke machine and a sound system. It&amp;#39;s in the cards.&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

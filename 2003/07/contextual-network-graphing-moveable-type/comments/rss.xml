@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on contextual network graphing moveable type</title>
+		<link>https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:00 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Dav commented on &#39;contextual network graphing moveable type&#39;</title>
+			<link>https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51d4970c#comment-6a00d834581abf69e20115710e51d4970c</link>
+			<dc:creator>Dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51d4970c#comment-6a00d834581abf69e20115710e51d4970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:01 -0700</pubDate>
+			<description>&lt;p&gt;Dan, thanks I&amp;#39;ll try this out...&lt;/p&gt;
+
+&lt;p&gt;And Maciej, I&amp;#39;ll also look at your perl module, thanks!&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Maciej Ceglowski commented on &#39;contextual network graphing moveable type&#39;</title>
+			<link>https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51d0970c#comment-6a00d834581abf69e20115710e51d0970c</link>
+			<dc:creator>Maciej Ceglowski</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51d0970c#comment-6a00d834581abf69e20115710e51d0970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:01 -0700</pubDate>
+			<description>&lt;p&gt;You can check out my Search::ContextGraph module (&lt;a href=&quot;http://www.cpan.org)&quot; rel=&quot;nofollow&quot;&gt;http://www.cpan.org)&lt;/a&gt; for an example of how to add local and global term weighting into the model.  It&amp;#39;s Perl, but the weighting code will be analogous in Java or C#.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Dan commented on &#39;contextual network graphing moveable type&#39;</title>
+			<link>https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51cf970c#comment-6a00d834581abf69e20115710e51cf970c</link>
+			<dc:creator>Dan</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51cf970c#comment-6a00d834581abf69e20115710e51cf970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:01 -0700</pubDate>
+			<description>&lt;p&gt;Did I say divide by -log(P)? I meant multiply.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Dan commented on &#39;contextual network graphing moveable type&#39;</title>
+			<link>https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51c2970c#comment-6a00d834581abf69e20115710e51c2970c</link>
+			<dc:creator>Dan</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51c2970c#comment-6a00d834581abf69e20115710e51c2970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:00 -0700</pubDate>
+			<description>&lt;p&gt;Came here via your link in the boingboing comments. Interesting stuff! In a quick look over the document at headmap you linked, two things stand out:&lt;/p&gt;
+
+&lt;p&gt;1) Just as the propagation of significance through a word is scaled down by how common (document-diverse) the word is, propagation through a document should be scaled down by how word-diverse the document is. This would help maintain specificity.&lt;/p&gt;
+
+&lt;p&gt;2) Instead of dividing by the square root of word occurrences as a scaling factor, I&amp;#39;m recklessly guessing based on info. theory that it should probably be something related to -log (probability of word occurrence). Same-but-reversed for documents: divide by -log (number of indexed words in document / total indexed words). I know, I know, math first, then post. Sorry.&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

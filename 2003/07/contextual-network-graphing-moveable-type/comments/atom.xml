@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on contextual network graphing moveable type</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on contextual network graphing moveable type" href="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="contextual network graphing moveable type" href="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:00Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Dav commented on &#39;contextual network graphing moveable type&#39;</title>
+			<link rel="alternate" type="text/html" title="Dan, thanks I&#39;ll try this out... And Maciej, I&#39;ll also look at your perl module, thanks!" href="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51d4970c#comment-6a00d834581abf69e20115710e51d4970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e51d4970c</id>
+			<published>2009-07-14T13:34:01Z</published>
+			<updated>2009-07-14T13:34:01Z</updated>
+			<author>
+				<name>Dav</name>
+                <uri>http://danger-island.com/~dav/writeon/</uri>
+			</author>
+			<summary>Dan, thanks I&#39;ll try this out... And Maciej, I&#39;ll also look at your perl module, thanks!</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html">&lt;p&gt;Dan, thanks I&amp;#39;ll try this out...&lt;/p&gt;
+
+&lt;p&gt;And Maciej, I&amp;#39;ll also look at your perl module, thanks!&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Maciej Ceglowski commented on &#39;contextual network graphing moveable type&#39;</title>
+			<link rel="alternate" type="text/html" title="You can check out my Search::ContextGraph module (http://www.cpan.org) for an example of how to add local and global term weighting..." href="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51d0970c#comment-6a00d834581abf69e20115710e51d0970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e51d0970c</id>
+			<published>2009-07-14T13:34:01Z</published>
+			<updated>2009-07-14T13:34:01Z</updated>
+			<author>
+				<name>Maciej Ceglowski</name>
+                <uri>http://www.idlewords.com</uri>
+			</author>
+			<summary>You can check out my Search::ContextGraph module (http://www.cpan.org) for an example of how to add local and global term weighting...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html">&lt;p&gt;You can check out my Search::ContextGraph module (&lt;a href=&quot;http://www.cpan.org)&quot; rel=&quot;nofollow&quot;&gt;http://www.cpan.org)&lt;/a&gt; for an example of how to add local and global term weighting into the model.  It&amp;#39;s Perl, but the weighting code will be analogous in Java or C#.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Dan commented on &#39;contextual network graphing moveable type&#39;</title>
+			<link rel="alternate" type="text/html" title="Did I say divide by -log(P)? I meant multiply." href="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51cf970c#comment-6a00d834581abf69e20115710e51cf970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e51cf970c</id>
+			<published>2009-07-14T13:34:01Z</published>
+			<updated>2009-07-14T13:34:01Z</updated>
+			<author>
+				<name>Dan</name>
+                
+			</author>
+			<summary>Did I say divide by -log(P)? I meant multiply.</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html">&lt;p&gt;Did I say divide by -log(P)? I meant multiply.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Dan commented on &#39;contextual network graphing moveable type&#39;</title>
+			<link rel="alternate" type="text/html" title="Came here via your link in the boingboing comments. Interesting stuff! In a quick look over the document at headmap..." href="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html?cid=6a00d834581abf69e20115710e51c2970c#comment-6a00d834581abf69e20115710e51c2970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e51c2970c</id>
+			<published>2009-07-14T13:34:00Z</published>
+			<updated>2009-07-14T13:34:00Z</updated>
+			<author>
+				<name>Dan</name>
+                
+			</author>
+			<summary>Came here via your link in the boingboing comments. Interesting stuff! In a quick look over the document at headmap...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/07/contextual-network-graphing-moveable-type.html">&lt;p&gt;Came here via your link in the boingboing comments. Interesting stuff! In a quick look over the document at headmap you linked, two things stand out:&lt;/p&gt;
+
+&lt;p&gt;1) Just as the propagation of significance through a word is scaled down by how common (document-diverse) the word is, propagation through a document should be scaled down by how word-diverse the document is. This would help maintain specificity.&lt;/p&gt;
+
+&lt;p&gt;2) Instead of dividing by the square root of word occurrences as a scaling factor, I&amp;#39;m recklessly guessing based on info. theory that it should probably be something related to -log (probability of word occurrence). Same-but-reversed for documents: divide by -log (number of indexed words in document / total indexed words). I know, I know, math first, then post. Sorry.&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

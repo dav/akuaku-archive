@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on graffiti</title>
+		<link>https://www.akuaku.org/2005/02/graffiti.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2005/02/graffiti/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:48 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Mie commented on &#39;graffiti&#39;</title>
+			<link>https://www.akuaku.org/2005/02/graffiti.html?cid=6a00d834581abf69e201157202fb51970b#comment-6a00d834581abf69e201157202fb51970b</link>
+			<dc:creator>Mie</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/02/graffiti.html?cid=6a00d834581abf69e201157202fb51970b#comment-6a00d834581abf69e201157202fb51970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:48 -0700</pubDate>
+			<description>&lt;p&gt;I betcha they have cool graffiti in Brazil. If you get a collection there, that&amp;#39;ll be the beginning of a world-wide study that you&amp;#39;ll do over the next 50 years. I&amp;#39;ll carry your camera bag. That work? : )&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

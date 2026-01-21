@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on globe applet and geourl</title>
+		<link>https://www.akuaku.org/2003/01/globe-applet-and-geourl.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/01/globe-applet-and-geourl/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:33:48 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>anselm hook commented on &#39;globe applet and geourl&#39;</title>
+			<link>https://www.akuaku.org/2003/01/globe-applet-and-geourl.html?cid=6a00d834581abf69e201157202f4a9970b#comment-6a00d834581abf69e201157202f4a9970b</link>
+			<dc:creator>anselm hook</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/01/globe-applet-and-geourl.html?cid=6a00d834581abf69e201157202f4a9970b#comment-6a00d834581abf69e201157202f4a9970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:48 -0700</pubDate>
+			<description>&lt;p&gt;That was me - although I think I based it on Tom&amp;#39;s applet - which was the source for both of our applets (I don&amp;#39;t remember since I did this a few years ago).&lt;/p&gt;
+
+&lt;p&gt;In any case doing globes seems like a good idea - somehow (and I can&amp;#39;t really understand why) it seems different from geotool or other hardcore mapping tools...&lt;/p&gt;
+
+&lt;p&gt;So... wanna collaborate on a super-duper version?  This whole area is really interesting - there is a lot of neat stuff that could be done here - I mailed you about this earlier and I never got a response back from you....&lt;/p&gt;
+
+&lt;p&gt; - a&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on party car</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on party car" href="https://www.akuaku.org/2004/01/party-car/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="party car" href="https://www.akuaku.org/2004/01/party-car.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:03Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2004/01/party-car/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Eddie commented on &#39;party car&#39;</title>
+			<link rel="alternate" type="text/html" title="Party Car ruled! Next month, twice as many people, disco ball, smoke machine and a sound system. It&#39;s in the..." href="https://www.akuaku.org/2004/01/party-car.html?cid=6a00d834581abf69e20115710e5236970c#comment-6a00d834581abf69e20115710e5236970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5236970c</id>
+			<published>2009-07-14T13:34:03Z</published>
+			<updated>2009-07-14T13:34:03Z</updated>
+			<author>
+				<name>Eddie</name>
+                <uri>http://www.eddie.com</uri>
+			</author>
+			<summary>Party Car ruled! Next month, twice as many people, disco ball, smoke machine and a sound system. It&#39;s in the...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2004/01/party-car.html">&lt;p&gt;Party Car ruled! Next month, twice as many people, disco ball, smoke machine and a sound system. It&amp;#39;s in the cards.&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

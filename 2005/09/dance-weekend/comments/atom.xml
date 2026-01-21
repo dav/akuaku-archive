@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Dance Weekend</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Dance Weekend" href="https://www.akuaku.org/2005/09/dance-weekend/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Dance Weekend" href="https://www.akuaku.org/2005/09/dance-weekend.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:11Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2005/09/dance-weekend/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Ele commented on &#39;Dance Weekend&#39;</title>
+			<link rel="alternate" type="text/html" title="I&#39;m a little behind in my blog-reading, but wanted to comment that this weekend sounded fabulous!!! How fun to have..." href="https://www.akuaku.org/2005/09/dance-weekend.html?cid=6a00d834581abf69e20115710e52ff970c#comment-6a00d834581abf69e20115710e52ff970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e52ff970c</id>
+			<published>2009-07-14T13:34:11Z</published>
+			<updated>2009-07-14T13:34:11Z</updated>
+			<author>
+				<name>Ele</name>
+                <uri>http://www.willdaddy.net/blog</uri>
+			</author>
+			<summary>I&#39;m a little behind in my blog-reading, but wanted to comment that this weekend sounded fabulous!!! How fun to have...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2005/09/dance-weekend.html">&lt;p&gt;I&amp;#39;m a little behind in my blog-reading, but wanted to comment that this weekend sounded fabulous!!!  How fun to have spent so much of it dancing??&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

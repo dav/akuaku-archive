@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on not missing</title>
+		<link>https://www.akuaku.org/2005/11/not-missing.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2005/11/not-missing/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:35:10 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Ele commented on &#39;not missing&#39;</title>
+			<link>https://www.akuaku.org/2005/11/not-missing.html?cid=6a00d834581abf69e201157202fd57970b#comment-6a00d834581abf69e201157202fd57970b</link>
+			<dc:creator>Ele</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/11/not-missing.html?cid=6a00d834581abf69e201157202fd57970b#comment-6a00d834581abf69e201157202fd57970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:10 -0700</pubDate>
+			<description>&lt;p&gt;That&amp;#39;s an amazing story!&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Heiko Hebig commented on &#39;not missing&#39;</title>
+			<link>https://www.akuaku.org/2005/11/not-missing.html?cid=6a00d834581abf69e201157202fd54970b#comment-6a00d834581abf69e201157202fd54970b</link>
+			<dc:creator>Heiko Hebig</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/11/not-missing.html?cid=6a00d834581abf69e201157202fd54970b#comment-6a00d834581abf69e201157202fd54970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:10 -0700</pubDate>
+			<description>&lt;p&gt;thanks for sharing this story. I wondered what had actually happened after seeing your images @ flickr. Glad noone got hurt.&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

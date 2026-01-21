@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on History Meme</title>
+		<link>https://www.akuaku.org/2008/06/history-meme.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2008/06/history-meme/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:35 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>dav commented on &#39;History Meme&#39;</title>
+			<link>https://www.akuaku.org/2008/06/history-meme.html?cid=6a00d834581abf69e201157202f9fe970b#comment-6a00d834581abf69e201157202f9fe970b</link>
+			<dc:creator>dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2008/06/history-meme.html?cid=6a00d834581abf69e201157202f9fe970b#comment-6a00d834581abf69e201157202f9fe970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:36 -0700</pubDate>
+			<description>&lt;p&gt;Ha, on OS X (and I think most modern unix systems) vi is symlinked to vim.&lt;/p&gt;
+
+&lt;p&gt;You&amp;#39;re typing 50% more than me to invoke the same utility!&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>jcruelty commented on &#39;History Meme&#39;</title>
+			<link>https://www.akuaku.org/2008/06/history-meme.html?cid=6a00d834581abf69e201157202f9f5970b#comment-6a00d834581abf69e201157202f9f5970b</link>
+			<dc:creator>jcruelty</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2008/06/history-meme.html?cid=6a00d834581abf69e201157202f9f5970b#comment-6a00d834581abf69e201157202f9f5970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:36 -0700</pubDate>
+			<description>&lt;p&gt;That&amp;#39;s interesting.  You use straight vi?! :D&lt;/p&gt;
+
+&lt;p&gt;amarpai@amarpai:~$ history | awk &amp;#39;{a[$2]++}END{for(i in a){print a[i] &amp;quot; &amp;quot; i}}&amp;#39; | sort -rn | head&lt;br /&gt;
+88 svn&lt;br /&gt;
+73 cd&lt;br /&gt;
+57 vim&lt;br /&gt;
+38 make&lt;br /&gt;
+31 rm&lt;br /&gt;
+30 more&lt;br /&gt;
+22 ls&lt;br /&gt;
+22 gvn&lt;br /&gt;
+22 clear&lt;br /&gt;
+17 g4&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on a sorry saga of stupidity and solutions started by spam</title>
+		<link>https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:33:59 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>mfrumin commented on &#39;a sorry saga of stupidity and solutions started by spam&#39;</title>
+			<link>https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html?cid=6a00d834581abf69e20115710e519e970c#comment-6a00d834581abf69e20115710e519e970c</link>
+			<dc:creator>mfrumin</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html?cid=6a00d834581abf69e20115710e519e970c#comment-6a00d834581abf69e20115710e519e970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:00 -0700</pubDate>
+			<description>&lt;p&gt;you said you need to &amp;quot;store the data in a hash table where the key is the requested url and the value is an array of all the different unique refers for that post&amp;quot;&lt;/p&gt;
+
+&lt;p&gt;my $d = {};&lt;br /&gt;
+while() {&lt;br /&gt;
+   my ($req_url, $refer) = parse_line($_);&lt;br /&gt;
+   if(!exists($d-&amp;gt;{$req_url})) {&lt;br /&gt;
+      $d-&amp;gt;{$req_url} = {};&lt;br /&gt;
+   }&lt;br /&gt;
+   $d-&amp;gt;{$req_url}-&amp;gt;{$refer} = 1;&lt;br /&gt;
+}&lt;/p&gt;
+
+&lt;p&gt;foreach my $k (keys %$d) {&lt;br /&gt;
+  print &amp;quot;URL: $k\n&amp;quot;;&lt;br /&gt;
+  foreach my $r (keys %{$d-&amp;gt;{$k}}) {&lt;br /&gt;
+     print &amp;quot;\tREFERER: $r\n&amp;quot;;&lt;br /&gt;
+  }&lt;br /&gt;
+}&lt;/p&gt;
+
+&lt;p&gt;this could definitely be done in many fewer lines, but i thought i&amp;#39;d be more expressive just for illustration&amp;#39;s sake.&lt;/p&gt;
+
+&lt;p&gt;obviously i&amp;#39;m working at home and procrastinating the shit out of my friday afternoon.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Mie commented on &#39;a sorry saga of stupidity and solutions started by spam&#39;</title>
+			<link>https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html?cid=6a00d834581abf69e20115710e5198970c#comment-6a00d834581abf69e20115710e5198970c</link>
+			<dc:creator>Mie</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html?cid=6a00d834581abf69e20115710e5198970c#comment-6a00d834581abf69e20115710e5198970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:59 -0700</pubDate>
+			<description>&lt;p&gt;I&amp;#39;m relieved it went well. I saw you go through all that although I didn&amp;#39;t really know what was going on. I&amp;#39;m so proud of you!&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

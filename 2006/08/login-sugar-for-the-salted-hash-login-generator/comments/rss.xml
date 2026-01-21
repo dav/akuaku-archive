@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on login sugar for the salted hash login generator</title>
+		<link>https://www.akuaku.org/2006/08/login-sugar-for-the-salted-hash-login-generator.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2006/08/login-sugar-for-the-salted-hash-login-generator/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:03 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>dav commented on &#39;login sugar for the salted hash login generator&#39;</title>
+			<link>https://www.akuaku.org/2006/08/login-sugar-for-the-salted-hash-login-generator.html?cid=6a00d834581abf69e201157202f703970b#comment-6a00d834581abf69e201157202f703970b</link>
+			<dc:creator>dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/08/login-sugar-for-the-salted-hash-login-generator.html?cid=6a00d834581abf69e201157202f703970b#comment-6a00d834581abf69e201157202f703970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:03 -0700</pubDate>
+			<description>&lt;p&gt;Roger, lines 76-79 or the README explain what you have to do with the migration script:&lt;/p&gt;
+
+&lt;p&gt;&amp;quot;This model is meant as an example and you should extend it. Rename it to db/migrate/###_login_sugar.rb where ### is the&lt;br /&gt;
+proper new migration level. If this is your first migration for this rails project, use 001.&amp;quot;&lt;/p&gt;
+
+&lt;p&gt;This is not supported under Rails 1.1.2, as stated in the announcement &amp;quot;All of the tests pass on Rails 1.1.[4-6]&amp;quot;.&lt;/p&gt;
+
+&lt;p&gt;To be more clear, it it is only tested for rails 1.1.4 and up.&lt;/p&gt;
+
+&lt;p&gt;I&amp;#39;m not sure if that is why your tests were failing or not, but I would suspect so.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Roger commented on &#39;login sugar for the salted hash login generator&#39;</title>
+			<link>https://www.akuaku.org/2006/08/login-sugar-for-the-salted-hash-login-generator.html?cid=6a00d834581abf69e201157202f6fc970b#comment-6a00d834581abf69e201157202f6fc970b</link>
+			<dc:creator>Roger</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/08/login-sugar-for-the-salted-hash-login-generator.html?cid=6a00d834581abf69e201157202f6fc970b#comment-6a00d834581abf69e201157202f6fc970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:03 -0700</pubDate>
+			<description>&lt;p&gt;I&amp;#39;m trying to use this under Rails 1.1.2. I had to change the name of the migration class from &amp;quot;LoginSugar&amp;quot; to &amp;quot;MigrationLoginSugar&amp;quot;. I got one error in the functional tests (test_delete) and&lt;br /&gt;
+and two failures (test_forgot_password, test_signup). These failures were similar to the ones in the original SHLG; setting use_instantiated_fixtures in test_helper.rb didn&amp;#39;t help. I was unable to signup until I fixed lib/clock.rb (at() and now() were defined as instance methods, but called as class methods in models/user.rb). Then I was able to signup and confirm, but my session disappeared when I navigated off the welcome page, and subsequent logins are unsuccessful.&lt;/p&gt;
+
+&lt;p&gt;In short: not confidence-inspiring.  It&amp;#39;s frustrating, as the features are just what I need.  I&amp;#39;m going to go the acts_as_authenticated route, which is more labor-intensive, but at least I&amp;#39;ll understand how it works at every step of the way.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>BobF commented on &#39;login sugar for the salted hash login generator&#39;</title>
+			<link>https://www.akuaku.org/2006/08/login-sugar-for-the-salted-hash-login-generator.html?cid=6a00d834581abf69e201157202f6f2970b#comment-6a00d834581abf69e201157202f6f2970b</link>
+			<dc:creator>BobF</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/08/login-sugar-for-the-salted-hash-login-generator.html?cid=6a00d834581abf69e201157202f6f2970b#comment-6a00d834581abf69e201157202f6f2970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:03 -0700</pubDate>
+			<description>&lt;p&gt;Works well, although if you haven&amp;#39;t ever installed the localization stuff you may have a few things to work through on Windows (see &lt;a href=&quot;http://wiki.rubyonrails.com/rails/pages/iconv/&quot; rel=&quot;nofollow&quot;&gt;http://wiki.rubyonrails.com/rails/pages/iconv/&lt;/a&gt; for details).&lt;/p&gt;
+
+&lt;p&gt;I also had to fix one thing when using the 0.9.0 version of this: almost every spot in the files where &amp;quot;first_name&amp;quot; is used turns out to have two references to &amp;quot;first_name&amp;quot; and none to &amp;quot;last_name&amp;quot;. Key ones include migration_login_sugar.rb, _edit.rhtml, user_controller.rb, user_notify.rb (multiple times).&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

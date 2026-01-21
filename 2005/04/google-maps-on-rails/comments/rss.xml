@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on Google Maps on Rails</title>
+		<link>https://www.akuaku.org/2005/04/google-maps-on-rails.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2005/04/google-maps-on-rails/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:10 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Ch.Srinivas Reddy commented on &#39;Google Maps on Rails&#39;</title>
+			<link>https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7ca970b#comment-6a00d834581abf69e201157202f7ca970b</link>
+			<dc:creator>Ch.Srinivas Reddy</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7ca970b#comment-6a00d834581abf69e201157202f7ca970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:11 -0700</pubDate>
+			<description>&lt;p&gt;Instead of loading the API from &lt;a href=&quot;http://maps.google.com/apis,&quot; rel=&quot;nofollow&quot;&gt;http://maps.google.com/apis,&lt;/a&gt; you load the common loader from &lt;a href=&quot;http://www.google.com/jsapi.&quot; rel=&quot;nofollow&quot;&gt;http://www.google.com/jsapi.&lt;/a&gt; You can pass your existing Google Maps API key to this URL:&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>dav commented on &#39;Google Maps on Rails&#39;</title>
+			<link>https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7c9970b#comment-6a00d834581abf69e201157202f7c9970b</link>
+			<dc:creator>dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7c9970b#comment-6a00d834581abf69e201157202f7c9970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:11 -0700</pubDate>
+			<description>&lt;p&gt;Oh yeah, this is waaaaaay out of date. Check out O&amp;#39;Reilly&amp;#39;s Google Map Hacks book if you want something a bit more up to date. Or just go straight to the Google Map API.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>JasonBelec commented on &#39;Google Maps on Rails&#39;</title>
+			<link>https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7c4970b#comment-6a00d834581abf69e201157202f7c4970b</link>
+			<dc:creator>JasonBelec</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/04/google-maps-on-rails.html?cid=6a00d834581abf69e201157202f7c4970b#comment-6a00d834581abf69e201157202f7c4970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:10 -0700</pubDate>
+			<description>&lt;p&gt;This tip looks worthwhile. I&amp;#39;m trying to play around with this stuff to get me going. However with the code supplied, at least on the latest rails updates, I can&amp;#39;t seem to get the map to appear. Is it just because this is a little out of date? Or am I missing the obvious?&lt;/p&gt;
+
+&lt;p&gt;Thanks for any help clearing this up.&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

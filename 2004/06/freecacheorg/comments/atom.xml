@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on freecache.org</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on freecache.org" href="https://www.akuaku.org/2004/06/freecacheorg/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="freecache.org" href="https://www.akuaku.org/2004/06/freecacheorg.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:35:02Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2004/06/freecacheorg/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Dav commented on &#39;freecache.org&#39;</title>
+			<link rel="alternate" type="text/html" title="Good question, Thomas. And it&#39;s answered at the freecache site: http://www.archive.org/about/faqs.php#FreeCache Why not BitTorrent? BitTorrent is good and similar to..." href="https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fca3970b#comment-6a00d834581abf69e201157202fca3970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202fca3970b</id>
+			<published>2009-07-14T13:35:02Z</published>
+			<updated>2009-07-14T13:35:02Z</updated>
+			<author>
+				<name>Dav</name>
+                <uri>http://AkuAku.org/</uri>
+			</author>
+			<summary>Good question, Thomas. And it&#39;s answered at the freecache site: http://www.archive.org/about/faqs.php#FreeCache Why not BitTorrent? BitTorrent is good and similar to...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2004/06/freecacheorg.html">&lt;p&gt;Good question, Thomas. And it&amp;#39;s answered at the freecache site: &lt;a href=&quot;http://www.archive.org/about/faqs.php#FreeCache&quot; rel=&quot;nofollow&quot;&gt;http://www.archive.org/about/faqs.php#FreeCache&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Why not BitTorrent?&lt;/p&gt;
+
+&lt;p&gt;BitTorrent is good and similar to FreeCache in that it balances download &amp;quot;horizontically&amp;quot;. BitTorrent uses other BitTorrent clients for this balancing; these clients often become un-available after a particular file is not popular anymore. The FreeCache system utilizes permanent FreeCaches that don&amp;#39;t go away (although particular files get flushed out after a while). Unlike BitTorrent, the FreeCache system is transparent to the end-user. No new client or server software is required, and the files do not need to be converted. To offer a file via the FreeCache system, all you need to do is prefix the URL with &lt;a href=&quot;http://freecache.org/&quot; rel=&quot;nofollow&quot;&gt;http://freecache.org/&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;BitTorrent is a w e s o m e and Bram is a genius, but freecache is a worthy addition to the arena.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Thomas commented on &#39;freecache.org&#39;</title>
+			<link rel="alternate" type="text/html" title="How does this compare in practice/effectiveness to Bit Torrent? http://bitconjurer.org/BitTorrent/introduction.html" href="https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fca0970b#comment-6a00d834581abf69e201157202fca0970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202fca0970b</id>
+			<published>2009-07-14T13:35:02Z</published>
+			<updated>2009-07-14T13:35:02Z</updated>
+			<author>
+				<name>Thomas</name>
+                
+			</author>
+			<summary>How does this compare in practice/effectiveness to Bit Torrent? http://bitconjurer.org/BitTorrent/introduction.html</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2004/06/freecacheorg.html">&lt;p&gt;How does this compare in practice/effectiveness to Bit Torrent?&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://bitconjurer.org/BitTorrent/introduction.html&quot; rel=&quot;nofollow&quot;&gt;http://bitconjurer.org/BitTorrent/introduction.html&lt;/a&gt;&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Boris Anthony commented on &#39;freecache.org&#39;</title>
+			<link rel="alternate" type="text/html" title="Call it a fortuitous coincidence. I saw it just this morning on Seb Paquet&#39;s weblog. :) http://radio.weblogs.com/0110772/2004/06/07.html#a1602" href="https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fc9c970b#comment-6a00d834581abf69e201157202fc9c970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202fc9c970b</id>
+			<published>2009-07-14T13:35:02Z</published>
+			<updated>2009-07-14T13:35:02Z</updated>
+			<author>
+				<name>Boris Anthony</name>
+                <uri>http://bopuc.levendis.com/</uri>
+			</author>
+			<summary>Call it a fortuitous coincidence. I saw it just this morning on Seb Paquet&#39;s weblog. :) http://radio.weblogs.com/0110772/2004/06/07.html#a1602</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2004/06/freecacheorg.html">&lt;p&gt;Call it a fortuitous coincidence. I saw it just this morning on Seb Paquet&amp;#39;s weblog. :) &lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://radio.weblogs.com/0110772/2004/06/07.html#a1602&quot; rel=&quot;nofollow&quot;&gt;http://radio.weblogs.com/0110772/2004/06/07.html#a1602&lt;/a&gt;&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

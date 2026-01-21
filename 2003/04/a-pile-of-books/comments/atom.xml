@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on a pile of books</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on a pile of books" href="https://www.akuaku.org/2003/04/a-pile-of-books/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="a pile of books" href="https://www.akuaku.org/2003/04/a-pile-of-books.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:49Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2003/04/a-pile-of-books/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Boros1124 commented on &#39;a pile of books&#39;</title>
+			<link rel="alternate" type="text/html" title="These books are very good. Although I would mention about the Eva Braun on the book. Good complement to the..." href="https://www.akuaku.org/2003/04/a-pile-of-books.html?cid=6a00d834581abf69e20147e2b85f0e970b#comment-6a00d834581abf69e20147e2b85f0e970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20147e2b85f0e970b</id>
+			<published>2011-02-21T13:11:52Z</published>
+			<updated>2011-02-22T06:04:51Z</updated>
+			<author>
+				<name>Boros1124</name>
+                <uri>http://profile.typepad.com/boros1124</uri>
+			</author>
+			<summary>These books are very good. Although I would mention about the Eva Braun on the book. Good complement to the...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/04/a-pile-of-books.html">&lt;p&gt;These books are very good. Although I would mention about the Eva Braun on the book. Good complement to the book Hitler.&lt;br /&gt;
+&lt;a href=&quot;http://www.konyv-konyvek.hu/book_images/44a/999640844a.jpg&quot; rel=&quot;nofollow&quot;&gt;http://www.konyv-konyvek.hu/book_images/44a/999640844a.jpg&lt;/a&gt;&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on story about ping</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on story about ping" href="https://www.akuaku.org/2002/09/story-about-ping/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="story about ping" href="https://www.akuaku.org/2002/09/story-about-ping.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:37Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2002/09/story-about-ping/comments/atom.xml/</id>
+    
+		<entry>
+			<title>ali commented on &#39;story about ping&#39;</title>
+			<link rel="alternate" type="text/html" title="i am a man with 45 years old" href="https://www.akuaku.org/2002/09/story-about-ping.html?cid=6a00d834581abf69e201157202f328970b#comment-6a00d834581abf69e201157202f328970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f328970b</id>
+			<published>2009-07-14T13:33:37Z</published>
+			<updated>2009-07-14T13:33:37Z</updated>
+			<author>
+				<name>ali</name>
+                <uri>http://sex</uri>
+			</author>
+			<summary>i am a man with 45 years old</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2002/09/story-about-ping.html">&lt;p&gt;i am a man with 45 years old&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

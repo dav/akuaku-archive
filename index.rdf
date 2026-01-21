@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:cc="http://web.resource.org/cc/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://www.akuaku.org/">
+<title>Aku Aku</title>
+<link>https://www.akuaku.org/</link>
+<description>v.. To move a tall, flat bottomed object (such as a bookshelf) by swiveling it alternatively on its corners in a &quot;walking&quot; fashion. [After the book by Thor Heyerdahl theorizing the statues of Easter Island were moved in this fashion.] source: LangMaker.com. Aku Aku also has another meaning: a spiritual guide.</description>
+<dc:language>en-US</dc:language>
+<dc:creator></dc:creator>
+<sy:updatePeriod>daily</sy:updatePeriod>
+<sy:updateFrequency>2</sy:updateFrequency>
+<dc:date>2022-11-24T06:52:55-08:00</dc:date>
+<admin:generatorAgent rdf:resource="http://www.typepad.com/" />
+
+
+<items>
+<rdf:Seq><rdf:li rdf:resource="https://www.akuaku.org/2022/11/vindication-in-brussel-sprouts.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2022/10/how-to-find-a-dragon-and-defeat-an-evil-wilderness.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2022/08/how-to-become-a-demonstrably-better-engineer.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2022/06/3000-year-old-turfan-man-pants.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2022/05/30-years-of-ideas.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2022/05/designed-by-a-tree.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2021/10/food-delivery-2021.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2021/08/an-ode-to-roblox-as-a-gathering-place.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2021/06/fighting-date-rape-with-nail-polish.html" />
+<rdf:li rdf:resource="https://www.akuaku.org/2020/06/post-pandemic-predictions.html" />
+</rdf:Seq>
+</items>
+
+</channel>
+
+<item rdf:about="https://www.akuaku.org/2022/11/vindication-in-brussel-sprouts.html">
+<title>Vindication in Brussel Sprouts</title>
+<link>https://www.akuaku.org/2022/11/vindication-in-brussel-sprouts.html</link>
+<description>When Brussel Sprouts suddenly popped up on every menu in San Francisco many years ago, I was both delighted and curious. Like many others I went from being barely aware of the food to enjoying it on a regular basis. I&#39;d often remark to people that there had to have been some development in agriculture or supply chain support that caused this, but no one ever agreed with me. Like seriously not a single person ever said &quot;yeah, I wonder what it was&quot;. Everyone thought it was just a trend. Those who were more of the foodie type insisted it...</description>
+<content:encoded>&lt;p&gt;When Brussel Sprouts suddenly popped up on every menu in San Francisco many years ago, I was both delighted and curious. Like many others I went from being barely aware of the food to enjoying it on a regular basis.&lt;/p&gt;
+&lt;p&gt;I&amp;#39;d often remark to people that there had to have been some development in agriculture or supply chain support that caused this, but no one ever agreed with me. Like seriously not a single person ever said &amp;quot;yeah, I wonder what it was&amp;quot;. Everyone thought it was just a trend. Those who were more of the foodie type insisted it was some famous chef who had kicked it off. I would say sure maybe that was the spark but there had to be something else. This sort of phenomenon is not like a friction-less meme on the Internet, nor like a fashion trend which comes from an industry with supply chains tuned to support to rapid re-specialization.&lt;/p&gt;
+&lt;p&gt;Well, finally the answer to this puzzle has arrived (via &lt;a href=&quot;https://marginalrevolution.com/&quot;&gt;Marginal Revolution&lt;/a&gt;). In the 1960s Big Ag dominated the market with a strain of Brussel Sprouts that had &lt;em&gt;great yields for mechanized production&lt;/em&gt;, but were &lt;strong&gt;more bitter&lt;/strong&gt;, causing a &lt;strong&gt;drop&lt;/strong&gt; in popularity for a good generation or two, and then:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;A study &lt;a href=&quot;https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291097-0010%28199809%2978%3A1%3C30%3A%3AAID-JSFA79%3E3.0.CO%3B2-N&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot;&gt;published in 1999&lt;/a&gt;&amp;#0160;by scientists from the seed and chemical company Novartis managed to pinpoint the specific compounds that gave Brussel sprouts their undesired bitterness: two glucosinolates called sinigrin and progoitrin.&lt;/p&gt;
+&lt;p&gt;This helped to prompt a number of seed companies to sift through gene banks to look for old varieties of vegetables that happened to have low levels of the bitter chemicals, according to&amp;#0160;&lt;a href=&quot;https://www.npr.org/sections/thesalt/2019/10/30/773457637/from-culinary-dud-to-stud-how-dutch-plant-breeders-built-our-brussels-sprouts-bo&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot;&gt;NPR&lt;/a&gt;. These less bitter varieties were then cross-pollinated with modern high-yielding ones, aiming to get the best of both worlds: a better-tasting product that could be cultivated on an industrial scale. After years of patience, they eventually produced a crop that was both tasty and economically viable.&lt;/p&gt;
+&lt;p&gt;And just like that, the former glory of Brussels sprouts was restored, shifting this vegetable from a culinary pariah to a prized side dish.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Click through on the photo below for a Brussel Sprouts Salad recipe I got from a friend:&lt;/p&gt;
+&lt;p&gt;&lt;a data-flickr-embed=&quot;true&quot; data-footer=&quot;true&quot; data-header=&quot;true&quot; href=&quot;https://www.flickr.com/photos/dav/6946569201/in/photolist-bzQZ1v&quot; title=&quot;Brussels Sprouts Salad&quot;&gt;&lt;img alt=&quot;Brussels Sprouts Salad&quot; height=&quot;640&quot; src=&quot;https://live.staticflickr.com/7202/6946569201_6b78b8bd12_z.jpg&quot; width=&quot;478&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;script src=&quot;//embedr.flickr.com/assets/client-code.js&quot;&gt;&lt;/script&gt;
+&lt;/p&gt;</content:encoded>
+
+
+<dc:subject>Food and Drink</dc:subject>
+<dc:subject>Science</dc:subject>
+<dc:subject>Thoughts</dc:subject>
+
+<dc:creator>dav</dc:creator>
+<dc:date>2022-11-24T06:52:55-08:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2022/10/how-to-find-a-dragon-and-defeat-an-evil-wilderness.html">
+<title>How to Find a Dragon and Defeat an Evil Wilderness</title>
+<link>https://www.akuaku.org/2022/10/how-to-find-a-dragon-and-defeat-an-evil-wilderness.html</link>
+<description>One of my favorite jobs was a consulting gig I did between when my co-founder and I realized we were running low on cash and were not going to be able to raise the funds we needed to grow our two person startup Meexo (most investors didn&#39;t believe people would use smart phones for dating in 2011), and when my co-founder got us acqui-hired by Live Nation (for enough money to pay back our investors&#39; convertible note and pocket a little for ourselves, he&#39;s really good). Anyhow, the main reason I liked that gig was the people. They were just...</description>
+<content:encoded>&lt;p&gt;One of my favorite jobs was a consulting gig I did between when my co-founder and I realized we were running low on cash and were not going to be able to raise the funds we needed to grow our two person startup &lt;a href=&quot;https://techcrunch.com/2011/09/13/meexo-bringing-game-ified-dating-to-your-smartphone/&quot;&gt;Meexo&lt;/a&gt; (most investors didn&amp;#39;t believe people would use smart phones for dating in 2011), and when my co-founder got us acqui-hired by Live Nation (for enough money to pay back our investors&amp;#39; convertible note and pocket a little for ourselves, he&amp;#39;s really good). Anyhow, the main reason I liked that gig was the people. They were just a great bunch to hang out with, and their product was visionary and interesting as well. I was only there for ~6 months before I ended up at Live Nation, and soon after they also got acquired by Yahoo.&lt;/p&gt;
+&lt;p&gt;Their product was an iPhone app that functioned as kind of an expert system personal assistant. It could hook into your calendar, your contacts, use location services to help you get to your next meeting, that kind of thing. The CEO was a highly thought of designer (and not just pixels, but UX chops too) so the product was beautiful and a joy to interact with. The small founding product/engineering team was also bunch of accomplished talented people. Notably several were from the early Netscape days. These people helped make history already, so I was pretty happy to be rubbing elbows with them. Every single one was a particular joy to spend time with in their own way.&lt;/p&gt;
+&lt;p&gt;One of my first tasks was to help overhaul the bespoke windowing system one of these founding engineers had created. At the time, Apple had an official SDK for creating iPhone apps including a windowing system called UIKit. Rather than learn this new system, he had taken an old windowing system he had previously created on a different operating system in a different language, and ported it to the iPhone&amp;#39;s operating system in Objective-C. The problem with this non-standard approach (I think it was called something-Box, let&amp;#39;s call it DBox) was that he was the only person who really knew how DBox worked. If they were going to grow and hire more iOS engineers, either they would all have to learn DBox or the app would need to be refactored to use the Apple&amp;#39;s standard UIKit system. Switching to the standard system not only would make the new engineers more productive, but comes with all the other benefits of using a broadly used and official approach: easier to hire experts at it, continued improvements by Apple, etc.&lt;/p&gt;
+&lt;p&gt;So I rolled up my sleeves and got to work figuring out how to convert to UIKit. At this point the app was already quite built out with many screens filed with text, buttons, images, animations ... and all of it was some component of DBox. It took a few days of studying the system but I started to get an idea of how DBox worked. It wasn&amp;#39;t easy because compared to UIKit which was built by a team at Apple and battle tested across thousands of apps, DBox was limited, bare bones and a bit more difficult in general.&lt;/p&gt;
+&lt;p&gt;One day at our morning standup, where the team gathered to update each other about the things we were working on, rather than jump into technical details I said something along these lines:&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Back in the early 80s I subscribed to Dragon Magazine, a monthly periodical for Dungeons &amp;amp; Dragons nerds. It was mostly filled with game-specific articles but it also often featured a short fiction story. One in particular that always stuck with me was about a person who entered a massive dark evil forest for reasons unknown.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;If you want to read this very short story for yourself first, issue #54 is available on the Internet Archive (&lt;a href=&quot;https://archive.org/details/DragonMagazine260_201801/DragonMagazine048/&quot;&gt;here&lt;/a&gt;). It&amp;#39;s on page 49. Scroll down past this image of the cover to continue with my recollection of the story.&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;asset-img-link&quot; href=&quot;https://dav.typepad.com/.a/6a00d834581abf69e202a308e45df8200c-pi&quot;&gt;&lt;img alt=&quot;Screen Shot 2022-10-22 at 9.53.10 AM&quot; class=&quot;asset asset-image at-xid-6a00d834581abf69e202a308e45df8200c img-responsive&quot; src=&quot;https://dav.typepad.com/.a/6a00d834581abf69e202a308e45df8200c-320wi&quot; style=&quot;display: block; margin-left: auto; margin-right: auto;&quot; title=&quot;Screen Shot 2022-10-22 at 9.53.10 AM&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;This was a gnarled woods that few dared to enter, and none had came back out. Everywhere and everything in this forest was corrupt and trying to kill the person from animals and poison plants to treacherous passages, but they trudged deeper and deeper until they reached the very heart of the forest. When they reached the very center, exhausted and bruised, they opened a pouch and drew from it a single seed. This person was a druid, a wizard of the natural living world. They planted that seed in this deepest depth of this forlorn forest and began to chant spells of growth and protection causing that seed to grow into a massive and powerful conduit of Good in the center of the Evil wood, and as they continued the Good spread outward relieving the surrounding flora and fauna of their malevolent enchantment until the whole forest was free and wonderful. Yesterday&lt;/em&gt;, I concluded, &lt;em&gt;I replaced a DBox button in our main screen with a UIButton.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;LOLz. This morning I woke up thinking about that story again, probably because I am once again working for someone from that team and decided to try to see if it was online. I did some searching on DuckDuckGo but nothing was really turning up. There is a &lt;a href=&quot;http://www.aeolia.net/dragondex/fiction.html&quot;&gt;comprehensive list of all the short fiction ever published in Dragon Magazine&lt;/a&gt;, but none of the titles rang a bell. The indefatigable Internet Archive of course has &lt;a href=&quot;https://archive.org/details/DragonMagazine260_201801/Dragon%20Magazine%20386/&quot;&gt;every issue of Dragon Magazine&lt;/a&gt; available for download as PDF (other than the one featuring the lone George R.R. Martin story of course :eyeroll:). I knew the story had to be from the late 70s / early 80s so I started poking around to figure out where that started and decided to download issues 40-99 and search through them. I downloaded a couple through the IA web interface, noted that the URL of the PDF was standardized, so I wrote a quick ruby script:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;span style=&quot;font-family: courier new, courier;&quot;&gt;(40..99).each do |i|&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;font-family: courier new, courier;&quot;&gt;&amp;#0160; puts i&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;font-family: courier new, courier;&quot;&gt;&amp;#0160; `wget https://archive.org/download/DragonMagazine260_201801/DragonMagazine0#{i}.pdf`&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;font-family: courier new, courier;&quot;&gt;&amp;#0160; sleep 0.25 # just a good habit&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;font-family: courier new, courier;&quot;&gt;end&lt;/span&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Then I converted all the PDFs to easily searchable text:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;span style=&quot;font-family: courier new, courier;&quot;&gt;find . -name &amp;quot;*.pdf&amp;quot; -exec pdftotext {} \;&lt;/span&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;And finally, grepped the .txt files for something I could remember from the story. &amp;quot;Druid&amp;quot; turned out to be too many hits, but &amp;quot;seed&amp;quot; was only 20 or so, and it was quickly obvious that the usage in issue #54 was from a story. It took about 20 minutes from waking up thinking about this story to being able to find it and read it again for the first time in ~40 years. That&amp;#39;s a great way to start the day! The story is as powerful as I remembered, although I had forgotten important bits, particularly that it is told from the point of view of the wilderness itself. Also that the druid was a half-elf, which was always my choice of character to play in AD&amp;amp;D since I was a half-Asian half-Caucasian myself.&lt;/p&gt;
+&lt;p&gt;Besides the &lt;a href=&quot;https://en.wikipedia.org/wiki/Hapa&quot;&gt;hapa&lt;/a&gt;-based identification with the hero why has this story stuck with me all these years? The month this issue came out, I turned 14 years old. I was a poor-not-white-enough-trash kid growing up deep in the actual woods of North Carolina. My home life with my retired Marine Corps alcoholic adoptive father was physically and emotionally abusive. I was bullied at school by racists (both white and black). We lived pretty far from other houses, surrounded mostly by a forest owned by the local paper mill and I spent a lot of time alone by myself venturing into the woods with my dogs, playing adventurer. I didn&amp;#39;t feel powerful though, and was troubled with my own burdens of anger. I didn&amp;#39;t feel I could change things although I desperately wanted to.&lt;/p&gt;
+&lt;p&gt;At 14 1/2 I started working as a dishwasher, and made enough to buy a Commodore 64. Coding became the new forest to explore. Christmas of 1982 my mother bought me a 300 baud modem and I&amp;#39;ve been online ever since; it took the rest of the world almost two decades to catch up. Somewhere along the line in this digital online world I started to live, as the short story ends, &amp;quot;for life and not hate, free to have good with my evil and calm with my violence.&amp;quot;&lt;/p&gt;</content:encoded>
+
+
+<dc:subject>Geek</dc:subject>
+<dc:subject>Thoughts</dc:subject>
+
+<dc:creator>dav</dc:creator>
+<dc:date>2022-10-23T13:39:23-07:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2022/08/how-to-become-a-demonstrably-better-engineer.html">
+<title>How to Become a Demonstrably Better Engineer</title>
+<link>https://www.akuaku.org/2022/08/how-to-become-a-demonstrably-better-engineer.html</link>
+<description>A friend who was looking for a new job texted me &quot;how does one become a demonstrably better engineer?&quot; Given what I knew of their context, I assumed they were looking for something actionable that would ratchet them up a notch in interviews (perceived more senior). The question stumped me. I just didn&#39;t have a good answer. Given the longstanding situation where companies interview in a manner optimized for the software engineering challenges of last century, there are only two ways I really know of that typically manner: be recruited directly by ex-colleagues who know your skills well, or excel...</description>
+<content:encoded>&lt;p&gt;&amp;#0160;&lt;/p&gt;
+&lt;p&gt;A friend who was looking for a new job texted me &amp;quot;how does one become a demonstrably better engineer?&amp;quot;&lt;/p&gt;
+&lt;p&gt;Given what I knew of their context, I assumed they were looking for something actionable that would ratchet them up a notch in interviews (perceived more senior). The question stumped me. I just didn&amp;#39;t have a good answer. Given the longstanding situation where companies interview in a manner optimized for the software engineering challenges of last century, there are only two ways I really know of that typically manner: be recruited directly by ex-colleagues who know your skills well, or excel at those wrongly optimized tech interview shenanigans. Sometimes the timing is off for the former to work.The problem with the latter is&amp;#0160; that the longer you spend actually doing typical 21st century engineering work, the less you remember how to pass those useless puzzles that rarely come up in real work (and when they do, are more quickly and reliably solved by doing a litle research rather than trying to implement something from 30 minutes at a white board).&lt;/p&gt;
+&lt;p&gt;It stumped me so much, I didn&amp;#39;t reply for a few days while I mulled it over. Then I went on vacation for a couple of weeks, feeling guiltier every time I remembered I still didn&amp;#39;t have an answer.&lt;/p&gt;
+&lt;blockquote class=&quot;twitter-tweet&quot;&gt;
+&lt;p dir=&quot;ltr&quot; lang=&quot;en&quot;&gt;Procrastination is like a credit card: it&amp;#39;s a lot of fun until you get the bill. - Christopher Parker&lt;/p&gt;
+— The Quote (@thequote) &lt;a href=&quot;https://twitter.com/thequote/status/1400020625041899526?ref_src=twsrc%5Etfw&quot;&gt;June 2, 2021&lt;/a&gt;&lt;/blockquote&gt;
+&lt;p&gt;
+&lt;script src=&quot;https://platform.twitter.com/widgets.js&quot;&gt;&lt;/script&gt;
+&lt;/p&gt;
+&lt;p&gt;I&amp;#39;ve spent a couple of decades hiring engineers off and on. Most of that time I&amp;#39;ve conducted the exact same pair programming interview, but that would be a whole other post and not likely to be relative to my friend&amp;#39;s interviews. I considered how I would start to believe someone was a senior level engineer in the absence of my usual rubric.&lt;/p&gt;
+&lt;p&gt;I still don&amp;#39;t have a great answer but I do have a couple of thoughts.&lt;/p&gt;
+&lt;p&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;1) I believe that the best software engineers are like blacksmiths.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a data-flickr-embed=&quot;true&quot; data-footer=&quot;true&quot; data-header=&quot;true&quot; href=&quot;https://www.flickr.com/photos/yiie/6417544511/in/photolist-aM6Apa-DPEHHF-2hkzQaU-own738-KvwuW2-popFft-owk6hb-fhfXru-GyiS1g-fWZKuP-A2LWBL-2hgVAHW-tAydwz-wZarGa-K6ut78-ouscow-qGEZER-fWZur4-bmPGrX-bmPKHz-prcmgV-ovgKac-bmPEor-oeSzSy-9s1dyV-2gVX2iW-2mjhy3v-5jRjZ1-68Vous-68RaJz-648Ctq-6jCaKg-67rauZ-txNoQ-bX9rJU-68RbCk-5DAz47-68Ra7c-d4JBFj-d4JBZu-d4JF7d-9ndipX-5jRk8q-d4JBkQ-2fxu6rK-2YQNxq-oeTui4-6jT6Kb-tAvZvD-6aFkvC&quot; title=&quot;Blacksmith in Dong Yang, China&quot;&gt;&lt;img alt=&quot;Blacksmith in Dong Yang, China&quot; height=&quot;427&quot; src=&quot;https://live.staticflickr.com/7166/6417544511_dd09270b41_z.jpg&quot; width=&quot;640&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;script src=&quot;//embedr.flickr.com/assets/client-code.js&quot;&gt;&lt;/script&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo credit: &lt;a href=&quot;https://flic.kr/p/aM6Apa&quot;&gt;Yi Chen&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Both blacksmiths and software engineers make their own tools.&lt;/strong&gt; The tools they use on the job are made of the same stuff they produce, so a master of the craft should be comfortable doing this. Making your own tools demonstrates not only that you understand how to do basic tasks for your job, but you probably also understand which tasks are the most important to the overall goals, and have creative thoughts about how the approach to those tasks could be improved. &lt;em&gt;So one way to demonstrate your skills are to be able to talk about the tools you have made and how they helped you and/or your colleagues reach team goals better.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Maybe you automated a tedious task that used to waste time and/or allow human error to creep in.&lt;/li&gt;
+&lt;li&gt;Maybe you extracted data on your processes and built a report to show where bottlenecks lie.&lt;/li&gt;
+&lt;li&gt;Maybe you built a tool to visualize your app logs in a richer way, allowing issues to be found quicker.&lt;/li&gt;
+&lt;li&gt;Maybe you extracted code to a sharable package so that it could be shared by system components.&lt;/li&gt;
+&lt;li&gt;Maybe you developed an IDE plugin that improved support for a custom part of your system.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I believe conversation about tools you&amp;#39;ve built reveal a lot about how an engineer thinks and can highlight the skills with which you feel comfortable. It can also be interesting to discuss the tools you didn&amp;#39;t build and why.&lt;/p&gt;
+&lt;p&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;2) Have a portfolio&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: left;&quot;&gt;&lt;a class=&quot;asset-img-link&quot; href=&quot;https://dav.typepad.com/.a/6a00d834581abf69e202a308db13fc200c-pi&quot; style=&quot;display: inline;&quot;&gt;&lt;img alt=&quot;Screenshot of Github project Issues&quot; class=&quot;asset  asset-image at-xid-6a00d834581abf69e202a308db13fc200c img-responsive&quot; src=&quot;https://dav.typepad.com/.a/6a00d834581abf69e202a308db13fc200c-320wi&quot; title=&quot;Screenshot of Github project Issues&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;One of the major problems with demonstrating your skill at interviews, is that probably all that great code you&amp;#39;ve written for past employers is closed source and unavailable to show. One solution to this is to have contributed to open source projects. Not everyone has time to start and maintain their own meaningful Open Source Software project, or even to make significant contributions to one, but just like the professional artists&amp;#39; need to maintain a public portfolio, there is a benefit to having something on Github you can point to and talk about.&lt;/p&gt;
+&lt;p&gt;I don&amp;#39;t plan on ever being a hiring manager again, but if I were I would consider the following as an addition to my usual pair programming exercise: ask the interviewee to be prepared to talk about a few contributions they made to OSS projects. It could be simply finding open Issues in an existing project and submitting a PR for it. Some things that might be interesting to discuss:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Why did they choose the project?&lt;/li&gt;
+&lt;li&gt;How did they communicate with existing contributors? (if the communication was public on Github, walk me through it)&lt;/li&gt;
+&lt;li&gt;Why do they think the Issue had not already been resolved?&lt;/li&gt;
+&lt;li&gt;What approaches did they consider in implementation? Why did they decide on the one that they did?&lt;/li&gt;
+&lt;li&gt;What tests did they add to ensure their implementation was correct?&lt;/li&gt;
+&lt;li&gt;How did they handle PR feedback?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;There are similar opportunities to have something in the OSS ecosystem without even contributing shipping code:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;They could pick a project with a lot of open PRs and in a technology they know well and simply code review them. In fact, given modern prevalence of code reviews, I think this would be a great thing to demonstrate to an interviewer.&lt;/li&gt;
+&lt;li&gt;They could contribute tests to low code coverage projects. It&amp;#39;s an even better story if these tests exposed previously unknown bugs!&lt;/li&gt;
+&lt;li&gt;They could contribute failing tests that highlight an open Issue.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Obviously the interviewee could cherry pick their best OSS contribution narratives to demonstrate, but as an interviewer I would value recency so even if you have a great story to tell and show from years back, I would still put a little time into having one or two recent examples as well.&lt;/p&gt;</content:encoded>
+
+
+<dc:subject>Geek</dc:subject>
+<dc:subject>Thoughts</dc:subject>
+<dc:subject>Web/Tech</dc:subject>
+
+<dc:creator>dav</dc:creator>
+<dc:date>2022-08-15T08:27:29-07:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2022/06/3000-year-old-turfan-man-pants.html">
+<title>3000 year old Turfan Man Pants</title>
+<link>https://www.akuaku.org/2022/06/3000-year-old-turfan-man-pants.html</link>
+<description>Some hipster retailer needs to make replicas of these 3,000 year old horse mounted fighter pants and sell them on Etsy. The pants&#39; basic design is strikingly similar to the pants most of us wear today, but closer inspection reveals the level of engineering that went into designing them. [...] And all of those components were woven as a single piece; there&#39;s no evidence of any of the fabric having been cut. [...] The Turfan trousers are an extremely functional design, but they’re also pretty damn fancy. As the weaver was working on that stretchy, roomy crotch piece, they alternated...</description>
+<content:encoded>&lt;p&gt;Some hipster retailer needs to make replicas of these &lt;a href=&quot;https://cdn.arstechnica.net/wp-content/uploads/2022/04/really-old-pants-800x450.jpg&quot;&gt;3,000 year old horse mounted fighter pants&lt;/a&gt; and sell them on Etsy.&lt;/p&gt;
+&lt;p&gt;&amp;#0160;&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;asset-img-link&quot; href=&quot;https://dav.typepad.com/.a/6a00d834581abf69e202a2eec8cef9200d-pi&quot;&gt;&lt;img alt=&quot;Screen Shot 2022-06-20 at 3.52.54 PM&quot; class=&quot;asset  asset-image at-xid-6a00d834581abf69e202a2eec8cef9200d img-responsive&quot; src=&quot;https://dav.typepad.com/.a/6a00d834581abf69e202a2eec8cef9200d-320wi&quot; style=&quot;display: block; margin-left: auto; margin-right: auto;&quot; title=&quot;Screen Shot 2022-06-20 at 3.52.54 PM&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The pants&amp;#39; basic design is strikingly similar to the pants most of us wear today, but closer inspection reveals the level of engineering that went into designing them. [...] And all of those components were woven as a single piece; there&amp;#39;s no evidence of any of the fabric having been cut. [...] The Turfan trousers are an extremely functional design, but they’re also pretty damn fancy. As the weaver was working on that stretchy, roomy crotch piece, they alternated different colors of weft threads to create pairs of brown stripes on an off-white background.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Source credit: &lt;a href=&quot;https://theprepared.org/newsletter-archive/2022-06-20?utm_source=newsletter&amp;amp;utm_medium=email&amp;amp;utm_campaign=2022-06-20&amp;amp;mc_cid=7b72dc1f70&amp;amp;mc_eid=1acb426549&quot;&gt;The Prepared newsletter&lt;/a&gt;&lt;/p&gt;</content:encoded>
+
+
+
+<dc:creator>dav</dc:creator>
+<dc:date>2022-06-20T15:59:58-07:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2022/05/30-years-of-ideas.html">
+<title>30 years of ideas</title>
+<link>https://www.akuaku.org/2022/05/30-years-of-ideas.html</link>
+<description>Since the early 90s I&#39;ve been keeping a list of various ideas I&#39;ve had for software products. It&#39;s not an exhaustive list, just the ones that I took seriously for some period of time. There are many others that never made it past the &quot;wouldn&#39;t it be cool&quot; concept phase and thus never made the list. Many of these listed below didn&#39;t make it much further than a couple of weeks of design and/or proof of concept coding, but some were actually pretty fully realized. Some were collaborations but the bulk were solo efforts. A lot of these read as...</description>
+<content:encoded>&lt;p&gt;Since the early 90s I&amp;#39;ve been keeping a list of various ideas I&amp;#39;ve had for software products. It&amp;#39;s not an exhaustive list, just the ones that I took seriously for some period of time. There are many others that never made it past the &amp;quot;wouldn&amp;#39;t it be cool&amp;quot; concept phase and thus never made the list. Many of these listed below didn&amp;#39;t make it much further than a couple of weeks of design and/or proof of concept coding, but some were actually pretty fully realized. Some were collaborations but the bulk were solo efforts. A lot of these read as kind of &amp;quot;so what&amp;quot; now, but at the time I was working on them, they were novel ideas that didn&amp;#39;t really exist yet! For instance the genealogy one was a couple of years before Ancestry.com and the like appeared. I recall my beta version of that mapped out the Simpsons family tree since that was one most people knew well at the time.&lt;/p&gt;
+&lt;p&gt;I would use this list for the common &amp;quot;Prior Invention Disclosure&amp;quot; you provide when taking a new job. I&amp;#39;m starting a new job this morning, and it could well be the job I end up retiring from. I figured I&amp;#39;d retire this list as well, but posting it here for posterity. I might come back later make longer posts for some of these.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;VR app for decorating and sharing 360 media&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;VR team sport game that mimics rules of rugby and can include players not in VR.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;VR training app for rugby wisdom&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;AR app that allows creating puzzle mazes overlaid in the real world that can be navigated by players.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;AR app that visualizes a heliocentric stable grid of nodes through Earth’s orbit.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Tool to create &amp;amp; interact with quizzes based on importing a spreadsheet.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Periodic True/False/Confidence quiz and social system.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Warehouse Management Tool for creating/processing picklists, and purchasing/printing shipping labels.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Professional rugby 7s production with specialized pitch allowing multi camera option for viewers.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Rugby club app for tracking game stats in real time&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Rugby 7s fan site for tracking players/staff across social media, collecting and visualizing data and tournament info&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;BideAndSeek tool that takes text input (usually from paste buffer) and uses known patterns to match it to a particular URL.&amp;#0160;&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;FamilyBank, an Alexa skill that allows a family to manage child allowance balances in Spending/Savings/Charity accounts.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Tadima/Okaeri mobile app and server system utilizing BT beacons to do tasks when the device nears the beacon.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mobile phone based dating app with reverse social graph and in-app economy features. (with Romain David)&lt;br /&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;ExqCor system for audience-collaborative real time script writing and on stage site-reading.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Handheld locative devices and support system.&lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Group notification system with web and voice drive components.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Online retail management system with general shopping cart and browsing features.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Online invitation management system.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Online retailer aggregation system for gift registries.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ephemr: way to send ephemeral photos not subject to screenshot capture using biological vision technique.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;EyesOn: system for geolocation photos of a stationary object and aggregating into a fly-through visualization experience.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Skedu: easy to use conference schedule creation and sharing tool with mobile app.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;iBurn: app for burning man attendees&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Real estate locative software for tracking home sales via user defined neighborhoods.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Collaborative system for creating, distributing and reviewing instructional audio content.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Genealogical collaborative online software.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Personal contact organizational system for “social hubs” (with Joi Ito).&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Collaboration studies interdisciplinary mapping system (in conjunction with The Institute for the Future).&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Travel planning site that aggregates travel fares and lodging rates from a given destination.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adult social network with Flash-based interactive creative facilities.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Sailors social network with educational, trip planning and historical reference facilities.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Video blogging tools with special integration with programming interpreters.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;System for displaying synchronized videos on mobile devices for multidimensional storytelling or informational purposes.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;iNag reminder system with custom text and voice delivery (in conjunction with Todd Siegel)&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Taste Profile Builder multiplayer game (in conjunction with Todd Siegel)&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Internet loan system that facilitates offering and managing of loans.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Blank White Server technology that allows user-driven server process customization.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Systems that assist in strategy and real-time game history analysis for online poker players.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;3-D anaglyphic (red/cyan) rendering and visualization software.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Peer to peer social darknet that allows encrypted peer to peer communications via a user relative authentication and authorization system.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Captcha software.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Distributed (telecommuting) software engineering, consulting and management processes with a focus on “follow the sun” development.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Virtual world/real world interface via RPC and audio/visual transmission.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Online chess game analysis system.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Photographic virtual tour software assembled from still photos..&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Social network and group messaging system mediated via mobile device and the internet.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Flash mob coordination system via web network and mobile devices.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Collaborative educational software that allows creation, sharing and engaging in “pop quizzes” tied into browser and OS activities.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;OpenCinema software that facilitates collaborative script writing, storyboarding, casting, shoot production management, marketing and distribution of cinematic works. Animation/graphical design and display software for decorative LED displays.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Electronic Lab Notebook for chemists with fast molecular substructure search capabilities.&lt;/span&gt;&lt;/li&gt;
+&lt;li aria-level=&quot;1&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Point of Sale retail management system for DOS systems.&lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;#0160;&amp;#0160;&amp;#0160; &lt;/span&gt;&lt;/p&gt;</content:encoded>
+
+
+<dc:subject>Thoughts</dc:subject>
+<dc:subject>Web/Tech</dc:subject>
+
+<dc:creator>dav</dc:creator>
+<dc:date>2022-05-31T08:15:23-07:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2022/05/designed-by-a-tree.html">
+<title>Designed By a Tree</title>
+<link>https://www.akuaku.org/2022/05/designed-by-a-tree.html</link>
+<description>I love this concept of creating a font which is carved into a tree and then updated yearly by capturing how the tree has modified it by growing.</description>
+<content:encoded>&lt;p&gt;I love this concept of &lt;a href=&quot;https://bjoernkarmann.dk/occlusion-grotesque?mc_cid=708851ed85&amp;amp;mc_eid=1acb426549&quot;&gt;creating a font which is carved into a tree and then updated yearly by capturing how the tree has modified it by growing&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&amp;#0160;&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;asset-img-link&quot; href=&quot;https://dav.typepad.com/.a/6a00d834581abf69e20282e1578abf200b-pi&quot;&gt;&lt;img alt=&quot;Screen Shot 2022-05-25 at 11.35.45 AM&quot; class=&quot;asset  asset-image at-xid-6a00d834581abf69e20282e1578abf200b img-responsive&quot; src=&quot;https://dav.typepad.com/.a/6a00d834581abf69e20282e1578abf200b-320wi&quot; style=&quot;display: block; margin-left: auto; margin-right: auto;&quot; title=&quot;Screen Shot 2022-05-25 at 11.35.45 AM&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&amp;#0160;&lt;/p&gt;
+&lt;p&gt;&amp;#0160;&lt;/p&gt;</content:encoded>
+
+
+
+<dc:creator>dav</dc:creator>
+<dc:date>2022-05-25T11:43:49-07:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2021/10/food-delivery-2021.html">
+<title>Food Delivery 2021</title>
+<link>https://www.akuaku.org/2021/10/food-delivery-2021.html</link>
+<description>Ran across an interesting project which at initial glance is about food delivery called Free Food. As I explain below, that&#39;s free as in speech not beer. The creator of it, Noah Levenson, has a pretty good intro video: Given the project name, at first I thought it was about getting food that would be thrown out distributed to hungry folks, but watching the video, it became clear that this is more about being able to order food directly from verified local restaurants on a decentralized trust network and avoiding the (almost criminally) inefficient middle man services like DoorDash, GrubHub,...</description>
+<content:encoded>&lt;p&gt;Ran across an interesting project which at initial glance is about food delivery called Free Food. As I explain below, that&amp;#39;s free as in speech not beer.&lt;/p&gt;
+&lt;p&gt;The creator of it, Noah Levenson, has a pretty good intro video:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://youtu.be/T77p2uGTOBQ&quot;&gt;&lt;img alt=&quot;image from github.com&quot; class=&quot;asset  asset-image at-xid-6a00d834581abf69e2026bdefba11b200c img-responsive&quot; src=&quot;https://dav.typepad.com/.a/6a00d834581abf69e2026bdefba11b200c-320wi&quot; style=&quot;display: block; margin-left: auto; margin-right: auto;&quot; title=&quot;image from github.com&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Given the project name, at first I thought it was about getting food that would be thrown out distributed to hungry folks, but watching the video, it became clear that this is more about being able to order food directly from verified local restaurants on a decentralized trust network and avoiding the (almost criminally) inefficient middle man services like DoorDash, GrubHub, UberEats, etc. The &lt;a href=&quot;https://github.com/noahlevenson/libfood&quot;&gt;README for the project&lt;/a&gt; explains the goals well and has a quick run down on why the middle man food &amp;quot;delivery&amp;quot; apps/services are so bad.&lt;/p&gt;
+&lt;p&gt;Using a decentralized network (think BitTorrent more than BitCoin) it allows for restaurants owners to verify their ownership of a particular local restaurant and publish their menus. This protects against the type of unauthorized listings and other fakery that the middle man services engage in, so you know you&amp;#39;re dealing with the real restaurant. Hungry people can find the menus of nearby restaurants and place orders. Reference implementations of the diner and restaurant clients are shown, although I didn&amp;#39;t see the source for them available. Presumably the restaurant uses its existing delivery staff for the delivery, or you can pick up.&lt;/p&gt;
+&lt;p&gt;This is an interesting project, particularly because it&amp;#39;s potential goes well beyond just restaurant delivery. Really any resource that can benefit from decentralized (no valueless middle man required) localized (relevant to you, where you are now) discovery can benefit from this type of system. In theory a delivery drivers could advertise themselves as resources and the system could do the matchmaking. Since the network is decentralized this would mean they wouldn&amp;#39;t have to share their fee with a middle man network provider.&lt;/p&gt;
+&lt;p&gt;I&amp;#39;d definitely give this a shot if it started up in my area. In the meantime there is a better sort of food delivery service that I&amp;#39;ve been using lately and have been quite happy with. It is called &lt;a href=&quot;http://www.clubfeast.com&quot;&gt;Club Feast&lt;/a&gt; (use my referral code &lt;span style=&quot;font-family: andale mono, times;&quot;&gt;&lt;strong&gt;dav1&lt;/strong&gt;&lt;/span&gt; if you try it out!). While it still is a middle man service, they have a twist on it that should benefit both the restaurants and the delivery drivers. It requires you to order your meals hours in advance (it used to be the previous day but in the past month they have been able to move it up to same day). This allows the restaurant and delivery network time to optimize the food preparation and the routes. It is a subscription service, which means you sign up for a certain number of meals a week and pre-pay for them as credits. It lets unused credits stack up and you can pause, so it is fair to the subscriber. The meal credits themselves are $7 each, so the meals are inexpensive although limited to what the restaurant decides to make available for $7. There are tons of options though so that has not been a problem for me in San Francisco. It seems like a great win-win-win compromise for the restaurants, drivers and customers, although I would love for a journalist to investigate and report on the actual outcomes.&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;asset-img-link&quot; href=&quot;https://dav.typepad.com/.a/6a00d834581abf69e20282e12bf86f200b-pi&quot;&gt;&lt;img alt=&quot;Screen Shot 2021-10-26 at 10.11.51 AM&quot; class=&quot;asset  asset-image at-xid-6a00d834581abf69e20282e12bf86f200b img-responsive&quot; src=&quot;https://dav.typepad.com/.a/6a00d834581abf69e20282e12bf86f200b-320wi&quot; style=&quot;display: block; margin-left: auto; margin-right: auto;&quot; title=&quot;Screen Shot 2021-10-26 at 10.11.51 AM&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Would a robust Free Food network be better than Club Feast? Perhaps? CF optimizes a somewhat different problem, but perhaps that could be layered into FF as well? Is there additional value CF could bring that benefits from its centralization? Not really sure. Some things I am sure about are that both of these are better than the dominant centralized apps, and that Free Food really needs to change its name, and the &lt;a href=&quot;https://github.com/noahlevenson/libfood/tree/master/test/futil&quot;&gt;paltry amount of tests&lt;/a&gt; in `libfood` is scary &lt;span class=&quot;emoji&quot;&gt;😂&lt;/span&gt;.&lt;/p&gt;
+&lt;p&gt;&amp;#0160;&lt;/p&gt;</content:encoded>
+
+
+
+<dc:creator>dav</dc:creator>
+<dc:date>2021-10-26T10:18:11-07:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2021/08/an-ode-to-roblox-as-a-gathering-place.html">
+<title>An Ode to Roblox as a Gathering Place</title>
+<link>https://www.akuaku.org/2021/08/an-ode-to-roblox-as-a-gathering-place.html</link>
+<description>I haven&#39;t spent a lot of time in Roblox, even though both of my kids have spent significant amounts of their time and my money there, but this essay about how it compares to those places where teenagers hang out and create their own space away from the rest of the world really resonates. It makes me want to give it a try again. Some choice excerpts: On his first experience in Roblox: In one of the very first games we played together (a work-in-progress safari game, the link to which I have since lost), V became a zebra, and...</description>
+<content:encoded>&lt;p&gt;I haven&amp;#39;t spent a lot of time in Roblox, even though both of my kids have spent &lt;em&gt;significant&lt;/em&gt; amounts of their time and my money there, but &lt;a href=&quot;https://pioneerworks.org/broadcast/i-know-a-place-pipkin&quot;&gt;this essay&lt;/a&gt; about how it compares to those places where teenagers hang out and create their own space away from the rest of the world really resonates. It makes me want to give it a try again.&lt;/p&gt;
+&lt;p&gt;Some choice excerpts:&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;asset-img-link&quot; href=&quot;https://i.imgur.com/ZljUfwY.png&quot;&gt;&lt;img alt=&quot;image from i.imgur.com&quot; class=&quot;asset  asset-image at-xid-6a00d834581abf69e2027880436e4c200d img-responsive&quot; src=&quot;https://dav.typepad.com/.a/6a00d834581abf69e2027880436e4c200d-320wi&quot; style=&quot;display: block; margin-left: auto; margin-right: auto;&quot; title=&quot;image from i.imgur.com&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;On his first experience in Roblox:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In one of the very first games we played together (a work-in-progress safari game, the link to which I have since lost), V became a zebra, and I was a lioness. We ran around a broad plain populated by other animals, trees in the distance, low clouds overhead, and the buzzing of insects on a 2-minute loop. The chat was full of messages from prey to prey, predator to predator. V was almost immediately killed by a cheetah who then got in the chat to say, “Overyone come to pr,” “theres meat.” Summoned, I did so, and as I ate the still-living digital body of my friend in the company of a stranger in the shape of a wild dog, I thought, “Oh. This is &lt;em&gt;special&lt;/em&gt;.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;On the game creation tools:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;But perhaps the most interesting thing about Roblox Studio is the Toolbox. Other game engines have assets stores, but none of them feel like this: a rollicking, copyright-fucked, messy, virus-filled, unsortable pile of labor and of love.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;On the long tail of forgotten worlds (games) waiting to be stumbled upon:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;But the things I am making in Roblox are not what are unique or compelling about Roblox, and the same could be said for most of the big games that populate the platform’s front page. Instead, what is so special here are the millions of bizarre little worlds, all networked together and waiting (mostly empty, sometimes for over a decade) to be dropped into and explored with friends.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;On the &amp;quot;brutal&amp;quot; &lt;a href=&quot;https://appleinsider.com/articles/21/08/23/roblox-raw-deal-pays-half-of-what-apples-app-store-does-to-developers&quot;&gt;monetization situation&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;As a developer, you can monetize your own games in a variety of ways, from the above-board (tip jars! cosmetics!) to the scammy. Developers earn 70% of Robux spent in their games, which is a pretty standard cut for an app store/developer split. However, getting USD back &lt;em&gt;out &lt;/em&gt;of Robux is a different story. The pay&lt;em&gt;out &lt;/em&gt;exchange rate drops to $0.0035 USD per 1 Robux, meaning the takeaway in real world currency is roughly 24.5% of any in-game commerce—a brutally extractive exchange rate.&lt;/p&gt;
+&lt;/blockquote&gt;</content:encoded>
+
+
+<dc:subject>Games</dc:subject>
+<dc:subject>Geek</dc:subject>
+<dc:subject>Web/Tech</dc:subject>
+
+<dc:creator>dav</dc:creator>
+<dc:date>2021-08-25T17:31:58-07:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2021/06/fighting-date-rape-with-nail-polish.html">
+<title>Fighting Date Rape With Nail Polish</title>
+<link>https://www.akuaku.org/2021/06/fighting-date-rape-with-nail-polish.html</link>
+<description>Now that Bill Cosby got an early release from prison, my friend Paul brought my attention to the company Undercover Colors that developed a clear nail polish that allows you to check a drink for drugs by dipping a fingernail into the drink. The nail polish changes colors if drugs are encountered. Brilliant! And love that it was founded by NC State students (didn&#39;t to school there, but did participate in their rugby club as a townie). It looks like the product has evolved slightly to a more typical strip test kit though. I supposed the manufacturing costs proved too...</description>
+<content:encoded>&lt;p&gt;Now that &lt;a href=&quot;https://apnews.com/article/bill-cosby-conviction-overturned-5c073fb64bc5df4d7b99ee7fadddbe5a&quot;&gt;Bill Cosby got an early release from prison&lt;/a&gt;, my friend Paul brought my attention to the company &lt;a href=&quot;https://www.undercovercolors.com/&quot;&gt;Undercover Colors&lt;/a&gt; that developed a clear nail polish that allows you to check a drink for drugs by dipping a fingernail into the drink. The nail polish changes colors if drugs are encountered.&lt;/p&gt;
+&lt;p&gt;Brilliant! And love that it was &lt;a href=&quot;https://www.engr.ncsu.edu/news/2015/10/06/more-than-a-nail-polish/&quot;&gt;founded by NC State students&lt;/a&gt; (didn&amp;#39;t to school there, but did participate in their rugby club as a townie).&lt;/p&gt;
+&lt;p&gt;&amp;#0160;&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;asset-img-link&quot; href=&quot;https://i.imgur.com/LqK0exS.png&quot;&gt;&lt;img alt=&quot;image from i.imgur.com&quot; class=&quot;asset  asset-image at-xid-6a00d834581abf69e20282e10cb28f200b img-responsive&quot; src=&quot;https://dav.typepad.com/.a/6a00d834581abf69e20282e10cb28f200b-320wi&quot; style=&quot;display: block; margin-left: auto; margin-right: auto;&quot; title=&quot;image from i.imgur.com&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;It looks like the product has evolved slightly to a more typical strip test kit though. I supposed the manufacturing costs proved too high? Hopefully they are still working on the more subtle version.&lt;/p&gt;</content:encoded>
+
+
+
+<dc:creator>dav</dc:creator>
+<dc:date>2021-06-30T12:19:25-07:00</dc:date>
+</item>
+<item rdf:about="https://www.akuaku.org/2020/06/post-pandemic-predictions.html">
+<title>Post Pandemic Predictions</title>
+<link>https://www.akuaku.org/2020/06/post-pandemic-predictions.html</link>
+<description>I started compiling this list before George Floyd was murdered, and its triteness bothers me now so I&#39;m just going to post it and move on. In no particular order: Masks largely stay culturally accepted in flu and allergy seasons from now on in the USA, but will always carry a political connotation so some groups will never wear them and mock those that do, but like punk rockers have always mocked people in suits. 15 years from now, a common trope will be determining how old some young adult is by what basic K-12 subject they seemed to have...</description>
+<content:encoded>&lt;p&gt;I started compiling this list before George Floyd was murdered, and its triteness bothers me now so I&amp;#39;m just going to post it and move on.&lt;/p&gt;
+&lt;p&gt;In no particular order:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Masks largely stay culturally accepted in flu and allergy seasons from now on in the USA, but will always carry a political connotation so some groups will never wear them and mock those that do, but like punk rockers have always mocked people in suits.&lt;/li&gt;
+&lt;li&gt;15 years from now, a common trope will be determining how old some young adult is by what basic K-12 subject they seemed to have completely missed. &amp;quot;How old is Alexandra? Well she can never remember what a gerund is, she must be 27-28.&amp;quot;&lt;/li&gt;
+&lt;li&gt;It&amp;#39;ll be seen as the inflection point for polyamory going mainstream when the released masses just can&amp;#39;t get enough of each other &lt;span class=&quot;emoji&quot;&gt;😂&lt;/span&gt;.&lt;/li&gt;
+&lt;li&gt;2021: long hair on dudes is back in fashion.&lt;/li&gt;
+&lt;li&gt;The artist live stream phenomenon is too beloved to simply disappear, but outdoor live music venues are going to see a boom. There might even be a combination of the two.&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+
+
+<dc:subject>Thoughts</dc:subject>
+
+<dc:creator>dav</dc:creator>
+<dc:date>2020-06-05T08:14:22-07:00</dc:date>
+</item>
+
+
+</rdf:RDF>
+
+<!-- ph=1 -->

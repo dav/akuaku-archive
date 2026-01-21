@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on subluminal</title>
+		<link>https://www.akuaku.org/2004/02/subluminal.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2004/02/subluminal/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:36 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Anonymous commented on &#39;subluminal&#39;</title>
+			<link>https://www.akuaku.org/2004/02/subluminal.html?cid=6a00d834581abf69e20115710e5680970c#comment-6a00d834581abf69e20115710e5680970c</link>
+			<dc:creator>Anonymous</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2004/02/subluminal.html?cid=6a00d834581abf69e20115710e5680970c#comment-6a00d834581abf69e20115710e5680970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:37 -0700</pubDate>
+			<description>&lt;p&gt;&amp;gt; Trouble is, I don&amp;#39;t see what the shutter&lt;br /&gt;
+&amp;gt; indicates, or how it demonstrates that &lt;br /&gt;
+&amp;gt; signals can&amp;#39;t be sent&lt;/p&gt;
+
+&lt;p&gt;I think the idea is that, if someone were to give me a uniform stream of faster-than-light blobs, then I might try to transmit information by using a shutter to alternately block/un-block some of these blobs.  I&amp;#39;d try to turn my uniform stream of fast-moving-blobs into a stream with an on-off pattern in it.&lt;/p&gt;
+
+&lt;p&gt;But these faster-than-light pulses move right through the shutter, so the applet is demonstrating, you can&amp;#39;t transmit info that way.&lt;/p&gt;
+
+&lt;p&gt;  &amp;gt; But what if you turned on and off just &lt;br /&gt;
+  &amp;gt; -some- of the waves (say the yellow ones);&lt;br /&gt;
+  &amp;gt; wouldn&amp;#39;t that translate into changes in &lt;br /&gt;
+  &amp;gt; the faster-than-light aggregate pattern?&lt;/p&gt;
+
+&lt;p&gt;No, because the aggregate pattern, at any horizontal position, is just the sum of the individual waves at that position.  If you induced changes into the yellow waves, those changes would move forward only at the speed of the yellow waves -- less than c.&lt;/p&gt;
+
+&lt;p&gt;If the applet allowed you to induce some flaw into the yellow waves, of course you&amp;#39;d see that flaw reflected in the aggregate wave.  But the faster-than-light pulses would -move-right-through- this flaw, just like they move right through the shutter.&lt;/p&gt;
+
+&lt;p&gt;The flaw would just move forward at less than c, right under the yellow waves responsible for it.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Sean commented on &#39;subluminal&#39;</title>
+			<link>https://www.akuaku.org/2004/02/subluminal.html?cid=6a00d834581abf69e20115710e567e970c#comment-6a00d834581abf69e20115710e567e970c</link>
+			<dc:creator>Sean</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2004/02/subluminal.html?cid=6a00d834581abf69e20115710e567e970c#comment-6a00d834581abf69e20115710e567e970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:36 -0700</pubDate>
+			<description>&lt;p&gt;Apparently information -can&amp;#39;t- be sent that way.  The caption on the applet says this is impossible, and it says you can activate something called a &amp;quot;shutter&amp;quot; in the visualization to demonstrate why it&amp;#39;s impossible.&lt;/p&gt;
+
+&lt;p&gt;Trouble is, I don&amp;#39;t see what the shutter indicates, or how it demonstrates that signals can&amp;#39;t be sent.  It seems to suggest that if you cut off the same portions of all the waves somewhere between starting point and endpoint, the wave patterns on either side (including the aggregate pattern) seem to pass right through it...  But what if you turned on and off just -some- of the waves (say the yellow ones); wouldn&amp;#39;t that translate into changes in the faster-than-light aggregate pattern?&lt;/p&gt;
+
+&lt;p&gt;Anyway I&amp;#39;m completely lost as to the math too so I take their word that we don&amp;#39;t have an ansible yet.  (Ansible = communication device from Enders Game books that allowed instantaneous communication between any two points in the universe.)&lt;/p&gt;
+
+&lt;p&gt;But we still have other freakish theories that might provide an ansible, like quantum tunneling and like the idea that paired subatomic particles will instantly react to changes in one another&amp;#39;s spins no matter how far from each other they&amp;#39;re separated.  &lt;/p&gt;
+
+&lt;p&gt;The most credible hypothesis along those lines suggests that items or persons placed into a large-enough afro will emerge instantly from another afro somewhere in the universe; the real difficulty is predicting or influencing which afro will become the destination-fro in any given fro-jaunt.&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on a sorry saga of stupidity and solutions started by spam</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on a sorry saga of stupidity and solutions started by spam" href="https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="a sorry saga of stupidity and solutions started by spam" href="https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:59Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam/comments/atom.xml/</id>
+    
+		<entry>
+			<title>mfrumin commented on &#39;a sorry saga of stupidity and solutions started by spam&#39;</title>
+			<link rel="alternate" type="text/html" title="you said you need to &quot;store the data in a hash table where the key is the requested url and..." href="https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html?cid=6a00d834581abf69e20115710e519e970c#comment-6a00d834581abf69e20115710e519e970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e519e970c</id>
+			<published>2009-07-14T13:34:00Z</published>
+			<updated>2009-07-14T13:34:00Z</updated>
+			<author>
+				<name>mfrumin</name>
+                
+			</author>
+			<summary>you said you need to &quot;store the data in a hash table where the key is the requested url and...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html">&lt;p&gt;you said you need to &amp;quot;store the data in a hash table where the key is the requested url and the value is an array of all the different unique refers for that post&amp;quot;&lt;/p&gt;
+
+&lt;p&gt;my $d = {};&lt;br /&gt;
+while() {&lt;br /&gt;
+   my ($req_url, $refer) = parse_line($_);&lt;br /&gt;
+   if(!exists($d-&amp;gt;{$req_url})) {&lt;br /&gt;
+      $d-&amp;gt;{$req_url} = {};&lt;br /&gt;
+   }&lt;br /&gt;
+   $d-&amp;gt;{$req_url}-&amp;gt;{$refer} = 1;&lt;br /&gt;
+}&lt;/p&gt;
+
+&lt;p&gt;foreach my $k (keys %$d) {&lt;br /&gt;
+  print &amp;quot;URL: $k\n&amp;quot;;&lt;br /&gt;
+  foreach my $r (keys %{$d-&amp;gt;{$k}}) {&lt;br /&gt;
+     print &amp;quot;\tREFERER: $r\n&amp;quot;;&lt;br /&gt;
+  }&lt;br /&gt;
+}&lt;/p&gt;
+
+&lt;p&gt;this could definitely be done in many fewer lines, but i thought i&amp;#39;d be more expressive just for illustration&amp;#39;s sake.&lt;/p&gt;
+
+&lt;p&gt;obviously i&amp;#39;m working at home and procrastinating the shit out of my friday afternoon.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Mie commented on &#39;a sorry saga of stupidity and solutions started by spam&#39;</title>
+			<link rel="alternate" type="text/html" title="I&#39;m relieved it went well. I saw you go through all that although I didn&#39;t really know what was going..." href="https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html?cid=6a00d834581abf69e20115710e5198970c#comment-6a00d834581abf69e20115710e5198970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5198970c</id>
+			<published>2009-07-14T13:33:59Z</published>
+			<updated>2009-07-14T13:33:59Z</updated>
+			<author>
+				<name>Mie</name>
+                <uri>http://kokochi.com</uri>
+			</author>
+			<summary>I&#39;m relieved it went well. I saw you go through all that although I didn&#39;t really know what was going...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2004/07/a-sorry-saga-of-stupidity-and-solutions-started-by-spam.html">&lt;p&gt;I&amp;#39;m relieved it went well. I saw you go through all that although I didn&amp;#39;t really know what was going on. I&amp;#39;m so proud of you!&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

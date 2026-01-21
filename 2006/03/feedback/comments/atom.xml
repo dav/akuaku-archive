@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Feedback</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Feedback" href="https://www.akuaku.org/2006/03/feedback/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Feedback" href="https://www.akuaku.org/2006/03/feedback.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2010-09-14T19:11:12Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2006/03/feedback/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Beau Smith commented on &#39;Feedback&#39;</title>
+			<link rel="alternate" type="text/html" title="thx dav" href="https://www.akuaku.org/2006/03/feedback.html?cid=6a00d834581abf69e20133f435aa31970b#comment-6a00d834581abf69e20133f435aa31970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20133f435aa31970b</id>
+			<published>2010-09-14T19:11:12Z</published>
+			<updated>2010-09-14T19:11:12Z</updated>
+			<author>
+				<name>Beau Smith</name>
+                
+			</author>
+			<summary>thx dav</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/03/feedback.html">&lt;p&gt;thx dav&lt;/p&gt;
+</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

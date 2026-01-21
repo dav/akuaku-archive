@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on blogpost.pl</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on blogpost.pl" href="https://www.akuaku.org/2003/01/blogpostpl/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="blogpost.pl" href="https://www.akuaku.org/2003/01/blogpostpl.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:36Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2003/01/blogpostpl/comments/atom.xml/</id>
+    
+		<entry>
+			<title>David Calvarese commented on &#39;blogpost.pl&#39;</title>
+			<link rel="alternate" type="text/html" title="I&#39;m wondering if you&#39;d know how to remove the stuff for decoding the japanese characters from this... I&#39;ve been trying..." href="https://www.akuaku.org/2003/01/blogpostpl.html?cid=6a00d834581abf69e20115710e5682970c#comment-6a00d834581abf69e20115710e5682970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5682970c</id>
+			<published>2009-07-14T13:34:37Z</published>
+			<updated>2009-07-14T13:34:37Z</updated>
+			<author>
+				<name>David Calvarese</name>
+                
+			</author>
+			<summary>I&#39;m wondering if you&#39;d know how to remove the stuff for decoding the japanese characters from this... I&#39;ve been trying...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/01/blogpostpl.html">&lt;p&gt;I&amp;#39;m wondering if you&amp;#39;d know how to remove the stuff for decoding the japanese characters from this...  I&amp;#39;ve been trying to get the script to work for me, but my host won&amp;#39;t install the perl module for that.&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

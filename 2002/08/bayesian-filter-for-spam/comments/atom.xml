@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on bayesian filter for spam</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on bayesian filter for spam" href="https://www.akuaku.org/2002/08/bayesian-filter-for-spam/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="bayesian filter for spam" href="https://www.akuaku.org/2002/08/bayesian-filter-for-spam.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:41Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2002/08/bayesian-filter-for-spam/comments/atom.xml/</id>
+    
+		<entry>
+			<title>none commented on &#39;bayesian filter for spam&#39;</title>
+			<link rel="alternate" type="text/html" title="If you check the website of Paul Graham every now and then you&#39;ll find that he&#39;s updating links to &quot;products&quot;..." href="https://www.akuaku.org/2002/08/bayesian-filter-for-spam.html?cid=6a00d834581abf69e20115710e4eb4970c#comment-6a00d834581abf69e20115710e4eb4970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e4eb4970c</id>
+			<published>2009-07-14T13:33:41Z</published>
+			<updated>2009-07-14T13:33:41Z</updated>
+			<author>
+				<name>none</name>
+                
+			</author>
+			<summary>If you check the website of Paul Graham every now and then you&#39;ll find that he&#39;s updating links to &quot;products&quot;...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2002/08/bayesian-filter-for-spam.html">&lt;p&gt;If you check the website of Paul Graham every now and then you&amp;#39;ll find that he&amp;#39;s updating links to &amp;quot;products&amp;quot; that already implement some of the ideas discussed in various Bayesian filtering papers (including his). Go here - &lt;a href=&quot;http://www.paulgraham.com/filters.html&quot; rel=&quot;nofollow&quot;&gt;http://www.paulgraham.com/filters.html&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Bayespam (found on freshmeat easily) is one such implementation in Perl. There are supposedly gains to be made by implementing in C code so check out SpamProbe and SpamOracle as well - these don&amp;#39;t call third party routines to do their thing.&lt;/p&gt;
+
+&lt;p&gt;Also - you might be interested in Memory Based Learning routines. Although it&amp;#39;s beyond me, it&amp;#39;s another machine learning algorithm type - and you can read a paper about it here - &lt;a href=&quot;http://arxiv.org/abs/cs.CL/0009009&quot; rel=&quot;nofollow&quot;&gt;http://arxiv.org/abs/cs.CL/0009009&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;And lastly - you might be interested to know that Microsoft have funded some research into Bayesian mail filtering (and I&amp;#39;m no M$ basher so don&amp;#39;t look for laughter here) and you might be interested in reading some of it here - &lt;a href=&quot;http://research.microsoft.com/~horvitz/junkfilter.htm&quot; rel=&quot;nofollow&quot;&gt;http://research.microsoft.com/~horvitz/junkfilter.htm&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Cheers&lt;/p&gt;
+
+&lt;p&gt;Watcher&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Moritz commented on &#39;bayesian filter for spam&#39;</title>
+			<link rel="alternate" type="text/html" title="Yes, please do so! Do you know of ANY implementations that already work so far? I know what Paul Graham..." href="https://www.akuaku.org/2002/08/bayesian-filter-for-spam.html?cid=6a00d834581abf69e20115710e4ea2970c#comment-6a00d834581abf69e20115710e4ea2970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e4ea2970c</id>
+			<published>2009-07-14T13:33:41Z</published>
+			<updated>2009-07-14T13:33:41Z</updated>
+			<author>
+				<name>Moritz</name>
+                
+			</author>
+			<summary>Yes, please do so! Do you know of ANY implementations that already work so far? I know what Paul Graham...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2002/08/bayesian-filter-for-spam.html">&lt;p&gt;Yes, please do so!&lt;/p&gt;
+
+&lt;p&gt;Do you know of ANY implementations that already work so far? I  know what Paul Graham is dealing with but he is still starting up...&lt;/p&gt;
+
+&lt;p&gt;Cheers,&lt;/p&gt;
+
+&lt;p&gt;Moritz&lt;br /&gt;
+info AT moritz HYPHON naumann DOT de&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

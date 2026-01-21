@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on a day in the second life</title>
+		<link>https://www.akuaku.org/2005/03/a-day-in-the-second-life.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2005/03/a-day-in-the-second-life/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:12 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>slant commented on &#39;a day in the second life&#39;</title>
+			<link>https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e5316970c#comment-6a00d834581abf69e20115710e5316970c</link>
+			<dc:creator>slant</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e5316970c#comment-6a00d834581abf69e20115710e5316970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:13 -0700</pubDate>
+			<description>&lt;p&gt;Huzzah!  Second Life now supports HTTP calls.  All is well.  In fact, here is a very cool example, made last year, of exactly what you are trying to do:&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://www.hackdiary.com/archives/000085.html&quot; rel=&quot;nofollow&quot;&gt;http://www.hackdiary.com/archives/000085.html&lt;/a&gt;&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>KageSeraph commented on &#39;a day in the second life&#39;</title>
+			<link>https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e5312970c#comment-6a00d834581abf69e20115710e5312970c</link>
+			<dc:creator>KageSeraph</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e5312970c#comment-6a00d834581abf69e20115710e5312970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:13 -0700</pubDate>
+			<description>&lt;p&gt;Hello, I&amp;#39;m led to believe that one can have dynamic photo serving in SL if you set the photo(s) up through the parcel video media URL.  Reference lslwiki.com/lslwiki/wakka.php?wakka=llParcelMediaCommandList  It makes for a bit of a hackjob, but it can be done.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Robert J Berger commented on &#39;a day in the second life&#39;</title>
+			<link>https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e530e970c#comment-6a00d834581abf69e20115710e530e970c</link>
+			<dc:creator>Robert J Berger</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e530e970c#comment-6a00d834581abf69e20115710e530e970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:13 -0700</pubDate>
+			<description>&lt;p&gt;So where is the Ruby code for the &amp;quot;server&amp;quot; side? I would love to see such an example in Ruby!&lt;/p&gt;
+
+&lt;p&gt;Have you done any other LSL coding?&lt;/p&gt;
+
+&lt;p&gt;Thanks!&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Leechman commented on &#39;a day in the second life&#39;</title>
+			<link>https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e530b970c#comment-6a00d834581abf69e20115710e530b970c</link>
+			<dc:creator>Leechman</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e530b970c#comment-6a00d834581abf69e20115710e530b970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:13 -0700</pubDate>
+			<description>&lt;p&gt;That&amp;#39;s the problem with being a super-villain, you get thwarted by stupid software. Those for() loops both got trashed because of the &amp;quot;less than&amp;quot; symbol in them.&lt;/p&gt;
+
+&lt;p&gt;they should both be something like &amp;quot;for(i = 0; i less-than rows/columns; i++)&amp;quot;&lt;/p&gt;
+
+&lt;p&gt;Eh, you&amp;#39;re a smart cookie, you can figure out what I&amp;#39;m getting at. The script in the prims should have an &amp;quot;on_rez&amp;quot; that does something smart with the parameter they&amp;#39;re passed, like sending it and their UUID back to the root prim in a link message.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Leechman commented on &#39;a day in the second life&#39;</title>
+			<link>https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e5308970c#comment-6a00d834581abf69e20115710e5308970c</link>
+			<dc:creator>Leechman</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/03/a-day-in-the-second-life.html?cid=6a00d834581abf69e20115710e5308970c#comment-6a00d834581abf69e20115710e5308970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:12 -0700</pubDate>
+			<description>&lt;p&gt;// rez a row of prims, passing them their &amp;quot;address&amp;quot; in the grid&lt;br /&gt;
+rez_row(string object, integer row, integer columns, vector offset)&lt;br /&gt;
+{&lt;br /&gt;
+  integer i;&lt;/p&gt;
+
+&lt;p&gt;  for(i = 0; i , );&lt;br /&gt;
+    countdown = 16*16;&lt;br /&gt;
+  }&lt;/p&gt;
+
+&lt;p&gt;// When I rez an object, bring it in to my link set&lt;br /&gt;
+  object_rezzed(key id)&lt;br /&gt;
+  {&lt;br /&gt;
+    llCreateLink(id, TRUE);&lt;br /&gt;
+    countdown -= 1;&lt;br /&gt;
+    if(countdown&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

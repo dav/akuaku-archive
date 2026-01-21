@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on prediction: agents make a comeback</title>
+		<link>https://www.akuaku.org/2005/04/prediction-agents-make-a-comeback.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2005/04/prediction-agents-make-a-comeback/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:06 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Boris Anthony commented on &#39;prediction: agents make a comeback&#39;</title>
+			<link>https://www.akuaku.org/2005/04/prediction-agents-make-a-comeback.html?cid=6a00d834581abf69e201157202f76f970b#comment-6a00d834581abf69e201157202f76f970b</link>
+			<dc:creator>Boris Anthony</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2005/04/prediction-agents-make-a-comeback.html?cid=6a00d834581abf69e201157202f76f970b#comment-6a00d834581abf69e201157202f76f970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:06 -0700</pubDate>
+			<description>&lt;p&gt;Yup, I feel it too. And I&amp;#39;m already talking to people doing it... and yup, search engine mechanisms and tags play a big role... and natrual language processing... and XML... &lt;/p&gt;
+
+&lt;p&gt;I just wish people wrapped their heads around the Semantic Web idea more... cause that would drive this one to the moon and back... :)&lt;/p&gt;
+
+&lt;p&gt;Step one? &amp;quot;Hello? Related tags? Yes I&amp;#39;d like you to tell me what the web thinks of &amp;quot;poutine&amp;quot;... aha, thanks...&amp;quot;&lt;/p&gt;
+
+&lt;p&gt;Alot can be infered from data objects and relationships between them... including data objects and relationships... ;)&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

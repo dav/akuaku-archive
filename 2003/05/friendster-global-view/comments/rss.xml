@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on friendster: global view</title>
+		<link>https://www.akuaku.org/2003/05/friendster-global-view.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/05/friendster-global-view/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:33:43 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Andy commented on &#39;friendster: global view&#39;</title>
+			<link>https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f43a970b#comment-6a00d834581abf69e201157202f43a970b</link>
+			<dc:creator>Andy</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f43a970b#comment-6a00d834581abf69e201157202f43a970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:44 -0700</pubDate>
+			<description>&lt;p&gt;Dav-&lt;br /&gt;
+I&amp;#39;m a student at the University of Washington in Seattle, and I am interested in doing an econometrics based project on friendster. Essentially, I&amp;#39;m looking to crawl friendster network and find the degree of correlation between one&amp;#39;s sex, possibly location, and interest, with the number of people in their network.&lt;br /&gt;
+My coding skills are dismal at best, and I would very appreciate your help, or perhaps you sharing some of your code that I could modify to complete my project.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Michael commented on &#39;friendster: global view&#39;</title>
+			<link>https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f422970b#comment-6a00d834581abf69e201157202f422970b</link>
+			<dc:creator>Michael</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f422970b#comment-6a00d834581abf69e201157202f422970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:44 -0700</pubDate>
+			<description>&lt;p&gt;FYI: &lt;a href=&quot;http://www.qrivy.net/friendgrapher.html&quot; rel=&quot;nofollow&quot;&gt;http://www.qrivy.net/friendgrapher.html&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;My take on friendster visualisation. Requires a Java VM.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Joe Germuska commented on &#39;friendster: global view&#39;</title>
+			<link>https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f41b970b#comment-6a00d834581abf69e201157202f41b970b</link>
+			<dc:creator>Joe Germuska</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f41b970b#comment-6a00d834581abf69e201157202f41b970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:44 -0700</pubDate>
+			<description>&lt;p&gt;Cool.  I&amp;#39;ve just spent an hour or so working on a Friendster spider -- my thought was to export a FoaF file from the data.  It wouldn&amp;#39;t be a very good FoaF file, since it wouldn&amp;#39;t have mboxes, but...&lt;/p&gt;
+
+&lt;p&gt;Anyway, like you, I&amp;#39;m just learning Python, but I did come across this cookie library which might help you get closer to publishing your code (and saving me the trouble of finishing... er, reinventing the wheel!) &lt;/p&gt;
+
+&lt;p&gt;I just discovered headmap from your archived email message related to this posting.  It looks right up my alley...&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

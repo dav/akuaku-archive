@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on a pile of books</title>
+		<link>https://www.akuaku.org/2003/04/a-pile-of-books.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/04/a-pile-of-books/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:33:49 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Boros1124 commented on &#39;a pile of books&#39;</title>
+			<link>https://www.akuaku.org/2003/04/a-pile-of-books.html?cid=6a00d834581abf69e20147e2b85f0e970b#comment-6a00d834581abf69e20147e2b85f0e970b</link>
+			<dc:creator>Boros1124</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/04/a-pile-of-books.html?cid=6a00d834581abf69e20147e2b85f0e970b#comment-6a00d834581abf69e20147e2b85f0e970b</guid>
+			<pubDate>Mon, 21 Feb 2011 22:04:51 -0800</pubDate>
+			<description>&lt;p&gt;These books are very good. Although I would mention about the Eva Braun on the book. Good complement to the book Hitler.&lt;br /&gt;
+&lt;a href=&quot;http://www.konyv-konyvek.hu/book_images/44a/999640844a.jpg&quot; rel=&quot;nofollow&quot;&gt;http://www.konyv-konyvek.hu/book_images/44a/999640844a.jpg&lt;/a&gt;&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

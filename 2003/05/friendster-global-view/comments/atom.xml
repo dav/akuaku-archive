@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on friendster: global view</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on friendster: global view" href="https://www.akuaku.org/2003/05/friendster-global-view/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="friendster: global view" href="https://www.akuaku.org/2003/05/friendster-global-view.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:43Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2003/05/friendster-global-view/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Andy commented on &#39;friendster: global view&#39;</title>
+			<link rel="alternate" type="text/html" title="Dav- I&#39;m a student at the University of Washington in Seattle, and I am interested in doing an econometrics based..." href="https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f43a970b#comment-6a00d834581abf69e201157202f43a970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f43a970b</id>
+			<published>2009-07-14T13:33:44Z</published>
+			<updated>2009-07-14T13:33:44Z</updated>
+			<author>
+				<name>Andy</name>
+                
+			</author>
+			<summary>Dav- I&#39;m a student at the University of Washington in Seattle, and I am interested in doing an econometrics based...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/05/friendster-global-view.html">&lt;p&gt;Dav-&lt;br /&gt;
+I&amp;#39;m a student at the University of Washington in Seattle, and I am interested in doing an econometrics based project on friendster. Essentially, I&amp;#39;m looking to crawl friendster network and find the degree of correlation between one&amp;#39;s sex, possibly location, and interest, with the number of people in their network.&lt;br /&gt;
+My coding skills are dismal at best, and I would very appreciate your help, or perhaps you sharing some of your code that I could modify to complete my project.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Michael commented on &#39;friendster: global view&#39;</title>
+			<link rel="alternate" type="text/html" title="FYI: http://www.qrivy.net/friendgrapher.html My take on friendster visualisation. Requires a Java VM." href="https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f422970b#comment-6a00d834581abf69e201157202f422970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f422970b</id>
+			<published>2009-07-14T13:33:44Z</published>
+			<updated>2009-07-14T13:33:44Z</updated>
+			<author>
+				<name>Michael</name>
+                
+			</author>
+			<summary>FYI: http://www.qrivy.net/friendgrapher.html My take on friendster visualisation. Requires a Java VM.</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/05/friendster-global-view.html">&lt;p&gt;FYI: &lt;a href=&quot;http://www.qrivy.net/friendgrapher.html&quot; rel=&quot;nofollow&quot;&gt;http://www.qrivy.net/friendgrapher.html&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;My take on friendster visualisation. Requires a Java VM.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Joe Germuska commented on &#39;friendster: global view&#39;</title>
+			<link rel="alternate" type="text/html" title="Cool. I&#39;ve just spent an hour or so working on a Friendster spider -- my thought was to export a..." href="https://www.akuaku.org/2003/05/friendster-global-view.html?cid=6a00d834581abf69e201157202f41b970b#comment-6a00d834581abf69e201157202f41b970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f41b970b</id>
+			<published>2009-07-14T13:33:44Z</published>
+			<updated>2009-07-14T13:33:44Z</updated>
+			<author>
+				<name>Joe Germuska</name>
+                <uri>http://blog.germuska.com</uri>
+			</author>
+			<summary>Cool. I&#39;ve just spent an hour or so working on a Friendster spider -- my thought was to export a...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/05/friendster-global-view.html">&lt;p&gt;Cool.  I&amp;#39;ve just spent an hour or so working on a Friendster spider -- my thought was to export a FoaF file from the data.  It wouldn&amp;#39;t be a very good FoaF file, since it wouldn&amp;#39;t have mboxes, but...&lt;/p&gt;
+
+&lt;p&gt;Anyway, like you, I&amp;#39;m just learning Python, but I did come across this cookie library which might help you get closer to publishing your code (and saving me the trouble of finishing... er, reinventing the wheel!) &lt;/p&gt;
+
+&lt;p&gt;I just discovered headmap from your archived email message related to this posting.  It looks right up my alley...&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

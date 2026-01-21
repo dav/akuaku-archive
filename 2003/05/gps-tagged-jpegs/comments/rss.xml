@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on gps tagged jpegs</title>
+		<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/05/gps-tagged-jpegs/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:33:50 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>crespowu commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f611970b#comment-6a00d834581abf69e201157202f611970b</link>
+			<dc:creator>crespowu</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f611970b#comment-6a00d834581abf69e201157202f611970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:58 -0700</pubDate>
+			<description>&lt;p&gt;Awesome!&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>clementinesunshine commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f60a970b#comment-6a00d834581abf69e201157202f60a970b</link>
+			<dc:creator>clementinesunshine</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f60a970b#comment-6a00d834581abf69e201157202f60a970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:57 -0700</pubDate>
+			<description>&lt;p&gt;close2me (www.close2me.com) also tags camera phone pics with location information and shares it with other users as they enter the area in which the pic was taken.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>DerekNobuyuki commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f604970b#comment-6a00d834581abf69e201157202f604970b</link>
+			<dc:creator>DerekNobuyuki</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f604970b#comment-6a00d834581abf69e201157202f604970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:57 -0700</pubDate>
+			<description>&lt;p&gt;Wow, this is certainly interesting...&lt;br /&gt;
+I&amp;#39;ve been playing around with these things lately because i want to be able to take a photo from my photo, add the gps information, then email it to my server and have that parsed up and added to my weblog with the geo data + map added... &lt;/p&gt;
+
+&lt;p&gt;however, have you found anything that works well with PHP? my Perl skills aren&amp;#39;t so great anymore...&lt;/p&gt;
+
+&lt;p&gt;a lot of people have been asking what kinds of phones have camera and gps... well i think almost ALL phones in Japan (and i&amp;#39;d guess South Korea as well, and i&amp;#39;ve seen some phones in Taiwan) have Cameras and GPS built into them (which is really great for things like navigation services, etc..)  I&amp;#39;m sure that most countries with an active mobilephone culture will have phones with gps and cameras in them soon, if they don&amp;#39;t already now.&lt;br /&gt;
+So it&amp;#39;s only a matter of time =)&lt;/p&gt;
+
+&lt;p&gt;I tried the perl EXIF Tool like Phil Harvey&amp;#39;s comment but unlike his results, my image has a GPS Position uses &amp;quot;deg&amp;quot;, single quote, and double quote notation... does this mean that there is no consistency between how it&amp;#39;s encoded between phones&lt;br /&gt;
+yours being KDDI-Toshiba A5301T while mine is KDDI-Hitachi W41H&lt;/p&gt;
+
+&lt;p&gt;GPS Version ID                  : 2.2.0.0&lt;br /&gt;
+GPS Latitude Ref                : North&lt;br /&gt;
+GPS Latitude                    : 34 deg 39&amp;#39; 7.78&amp;quot;&lt;br /&gt;
+GPS Longitude Ref               : East&lt;br /&gt;
+GPS Longitude                   : 135 deg 33&amp;#39; 18.15&amp;quot;&lt;br /&gt;
+GPS Map Datum                   : WGS-84&lt;br /&gt;
+GPS Processing Method           : GPS-FIX&lt;br /&gt;
+GPS Position                    : 34 deg 39&amp;#39; 7.78&amp;quot; N, 135 deg 33&amp;#39; 18.15&amp;quot; E&lt;/p&gt;
+
+&lt;p&gt;but definitely some very interesting results to play around with =)&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>drewzhrodague commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5fc970b#comment-6a00d834581abf69e201157202f5fc970b</link>
+			<dc:creator>drewzhrodague</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5fc970b#comment-6a00d834581abf69e201157202f5fc970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:57 -0700</pubDate>
+			<description>&lt;p&gt;I work on WiFiMaps.com -- we&amp;#39;re also using UMN Mapserver, for drawing detailed street level maps of Wi-Fi coverage. We&amp;#39;ve started investigating this technique, in not only encoding the lat/long into the maps we generate, but also for accepting JPEGs, and plotting their locations on our maps. Check out our progress at WiFiMaps.com&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Phil Harvey commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5ee970b#comment-6a00d834581abf69e201157202f5ee970b</link>
+			<dc:creator>Phil Harvey</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5ee970b#comment-6a00d834581abf69e201157202f5ee970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:57 -0700</pubDate>
+			<description>&lt;p&gt;I&amp;#39;m not sure why Image::Info doesn&amp;#39;t work for you, but in case you&amp;#39;re still looking for a Perl utility to extract GPS information, Image::ExifTool works with the JPG you posted.  It can be downloaded from &lt;a href=&quot;http://owl.phy.queensu.ca/~phil/exiftool/&quot; rel=&quot;nofollow&quot;&gt;http://owl.phy.queensu.ca/~phil/exiftool/&lt;/a&gt; .  The following is a dump of the exiftool output for your image:&lt;/p&gt;
+
+&lt;p&gt;---- ExifTool ----&lt;br /&gt;
+ExifTool Version Number         : 3.14&lt;br /&gt;
+---- File ----&lt;br /&gt;
+File Name                       : 2003-05-24_115510_28166_0.jpg&lt;br /&gt;
+File Size                       : 8KB&lt;br /&gt;
+File Type                       : JPG&lt;br /&gt;
+Image Width                     : 144&lt;br /&gt;
+Image Height                    : 176&lt;br /&gt;
+---- EXIF ----&lt;br /&gt;
+Image Description               : 030524_2221~01&lt;br /&gt;
+Make                            : KDDI-TS&lt;br /&gt;
+Camera Model Name               : A5301T&lt;br /&gt;
+Orientation                     : Horizontal (normal)&lt;br /&gt;
+X Resolution                    : 72&lt;br /&gt;
+Y Resolution                    : 72&lt;br /&gt;
+Resolution Unit                 : inches&lt;br /&gt;
+Y Cb Cr Positioning             : Co-sited&lt;br /&gt;
+Exif Version                    : 0220&lt;br /&gt;
+Shooting Date/Time              : 2003:05:24 22:21:01&lt;br /&gt;
+Components Configuration        : YCbCr&lt;br /&gt;
+Flash Pix Version               : 0100&lt;br /&gt;
+Color Space                     : sRGB&lt;br /&gt;
+Exif Image Width                : 144&lt;br /&gt;
+Exif Image Length               : 176&lt;br /&gt;
+---- GPS ----&lt;br /&gt;
+GPS Version ID                  : 2 2 0 0&lt;br /&gt;
+GPS Latitude Ref                : North&lt;br /&gt;
+GPS Latitude                    : 35 36 57.67&lt;br /&gt;
+GPS Longitude Ref               : East&lt;br /&gt;
+GPS Longitude                   : 139 41 50.34&lt;br /&gt;
+GPS Altitude Ref                : 0&lt;br /&gt;
+GPS Altitude                    : 78&lt;br /&gt;
+GPS Time Stamp                  : 22 29 14&lt;br /&gt;
+GPS Map Datum                   : WGS-84&lt;br /&gt;
+GPS Processing Method           : ASCII&lt;br /&gt;
+GPS Date Stamp                  : 2003:05:24&lt;br /&gt;
+---- Composite ----&lt;br /&gt;
+Image Size                      : 144x176&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>WWMX commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5ea970b#comment-6a00d834581abf69e201157202f5ea970b</link>
+			<dc:creator>WWMX</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5ea970b#comment-6a00d834581abf69e201157202f5ea970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:57 -0700</pubDate>
+			<description>&lt;p&gt;That is so cool!  This is the audience we&amp;#39;re looking for!  Who is &amp;#39;we&amp;#39;?  Check out the World-Wide Media eXchange:  &lt;a href=&quot;http://wwmx.org.&quot; rel=&quot;nofollow&quot;&gt;http://wwmx.org.&lt;/a&gt;  &lt;/p&gt;
+
+&lt;p&gt;Could someone send us a location-tagged photo taken by a phone camera?  &lt;/p&gt;
+
+&lt;p&gt;Thanks!&lt;br /&gt;
+The WWMX Team&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Martin Little commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5e6970b#comment-6a00d834581abf69e201157202f5e6970b</link>
+			<dc:creator>Martin Little</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5e6970b#comment-6a00d834581abf69e201157202f5e6970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:56 -0700</pubDate>
+			<description>&lt;p&gt;Jake -- what phone are you using to take GPS photos with?&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Jake commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5e2970b#comment-6a00d834581abf69e201157202f5e2970b</link>
+			<dc:creator>Jake</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5e2970b#comment-6a00d834581abf69e201157202f5e2970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:56 -0700</pubDate>
+			<description>&lt;p&gt;&lt;a href=&quot;http://www.geosnapper.com&quot; rel=&quot;nofollow&quot;&gt;http://www.geosnapper.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Ive been using it for over a year for just this purpose. Uploade your photo and it will automatically extract the GPS info and plot it on a map.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>|JG.| commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5da970b#comment-6a00d834581abf69e201157202f5da970b</link>
+			<dc:creator>|JG.|</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5da970b#comment-6a00d834581abf69e201157202f5da970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:56 -0700</pubDate>
+			<description>&lt;p&gt;very interested! I don&amp;#39;t know any cell phone which has camera and gps rx in one piece? what&amp;#39;s hardware is it? please. pleeeeese.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Zoran commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5d3970b#comment-6a00d834581abf69e201157202f5d3970b</link>
+			<dc:creator>Zoran</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5d3970b#comment-6a00d834581abf69e201157202f5d3970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:56 -0700</pubDate>
+			<description>&lt;p&gt;Cool stuff dude! What kind of camera is that, with a GPS inside??&lt;/p&gt;
+
+&lt;p&gt;BTW, check out OziExplorer [&lt;a href=&quot;http://www.oziexplorer.com/]&quot; rel=&quot;nofollow&quot;&gt;http://www.oziexplorer.com/]&lt;/a&gt; to map it onto real maps, e.g. Nasa&amp;#39;s&lt;br /&gt;
+Earth Science Applications Directorate MrSID Image Server:&lt;br /&gt;
+&lt;a href=&quot;https://zulu.ssc.nasa.gov/mrsid/&quot; rel=&quot;nofollow&quot;&gt;https://zulu.ssc.nasa.gov/mrsid/&lt;/a&gt;&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Ivan Pope commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5cd970b#comment-6a00d834581abf69e201157202f5cd970b</link>
+			<dc:creator>Ivan Pope</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5cd970b#comment-6a00d834581abf69e201157202f5cd970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:56 -0700</pubDate>
+			<description>&lt;p&gt;Can someone please let me know what phone it is that Mie uses, that has GPS and a camera in it. I know about phones with one or the other, but not both. Thanks, Ivan (ivan@ivanpope.com)&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Dav Coleman commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5be970b#comment-6a00d834581abf69e201157202f5be970b</link>
+			<dc:creator>Dav Coleman</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5be970b#comment-6a00d834581abf69e201157202f5be970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:55 -0700</pubDate>
+			<description>&lt;p&gt;I&amp;#39;m not aware of timezone even being part of the exif spec, and it isn&amp;#39;t in the data provided by mie&amp;#39;s phone. Here&amp;#39;s what is provided:&lt;/p&gt;
+
+&lt;p&gt;                    Filename: 2003-05-25_061254_5953_0.jpg&lt;br /&gt;
+             EXIF ColorSpace: 1&lt;br /&gt;
+EXIF ComponentsConfiguration: YCbCr&lt;br /&gt;
+       EXIF DateTimeOriginal: 2003:05:25 22:09:13&lt;br /&gt;
+        EXIF ExifImageLength: 176&lt;br /&gt;
+         EXIF ExifImageWidth: 144&lt;br /&gt;
+            EXIF ExifVersion: [48, 50, 50, 48]&lt;br /&gt;
+        EXIF FlashPixVersion: [48, 49, 48, 48]&lt;br /&gt;
+             GPS GPSAltitude: 84&lt;br /&gt;
+          GPS GPSAltitudeRef: 0&lt;br /&gt;
+             GPS GPSLatitude: [35, 39, 253/5]&lt;br /&gt;
+          GPS GPSLatitudeRef: N&lt;br /&gt;
+            GPS GPSLongitude: [139, 42, 2843/100]&lt;br /&gt;
+         GPS GPSLongitudeRef: E&lt;br /&gt;
+             GPS GPSMapDatum: WGS-84&lt;br /&gt;
+            GPS GPSTimeStamp: [22, 11, 0]&lt;br /&gt;
+            GPS GPSVersionID: [2, 2, 0, 0]&lt;br /&gt;
+              GPS Tag 0x001B: [65, 83, 67, 73, 73, 0, 0, 0, 65, 70, 76, 84, 45,70, 73, 88]&lt;br /&gt;
+              GPS Tag 0x001D: 2003:05:25&lt;br /&gt;
+            Image ExifOffset: 180&lt;br /&gt;
+               Image GPSInfo: 290&lt;br /&gt;
+      Image ImageDescription: 030525_2209~01&lt;br /&gt;
+                  Image Make: KDDI-TS&lt;br /&gt;
+                 Image Model: A5301T&lt;br /&gt;
+           Image Orientation: 1&lt;br /&gt;
+        Image ResolutionUnit: Pixels/Inch&lt;br /&gt;
+           Image XResolution: 72&lt;br /&gt;
+      Image YCbCrPositioning: 2&lt;br /&gt;
+           Image YResolution: 72&lt;br /&gt;
+     Includes JPEG thumbnail: No&lt;br /&gt;
+     Includes TIFF thumbnail: No&lt;/p&gt;
+
+&lt;p&gt;A GPS-Timezone library should be fairly trivial to write. Maybe we should offer it as a web service on headmap...&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>sam clegg commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5b5970b#comment-6a00d834581abf69e201157202f5b5970b</link>
+			<dc:creator>sam clegg</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5b5970b#comment-6a00d834581abf69e201157202f5b5970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:55 -0700</pubDate>
+			<description>&lt;p&gt;Adding GPS data to EXIF tags seems enevitable if your camera supports it.  &lt;/p&gt;
+
+&lt;p&gt;My online jpeg galley used pyexif to read tags &lt;br /&gt;
+(such as time and date) from my jpegs.  If this is not present or not correct the database of gallery metadata can override this.&lt;/p&gt;
+
+&lt;p&gt;One this I would like to know:  if a camera is GPS &lt;br /&gt;
+capable, does it also set the timezone of each image? (clearly this is possible)&lt;/p&gt;
+
+&lt;p&gt;It is quite annoying to have to add both peices of metadata seperately, when one is so clearly defined by the other.&lt;/p&gt;
+
+&lt;p&gt;Does anyone know of a GPS-&amp;gt;timezone library?&lt;br /&gt;
+Seems like it should be part of the standard&lt;br /&gt;
+python data classes.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Dav commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5ae970b#comment-6a00d834581abf69e201157202f5ae970b</link>
+			<dc:creator>Dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5ae970b#comment-6a00d834581abf69e201157202f5ae970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:55 -0700</pubDate>
+			<description>&lt;p&gt;MapFan apparently doesn&amp;#39;t like to play nicely anymore. I&amp;#39;ll switch it to @navi when I get back home (I&amp;#39;m at Narita airport now). BTW, it was great meeting/hanging out with you in Tokyo!&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Stuart Woodward commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5a7970b#comment-6a00d834581abf69e201157202f5a7970b</link>
+			<dc:creator>Stuart Woodward</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f5a7970b#comment-6a00d834581abf69e201157202f5a7970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:55 -0700</pubDate>
+			<description>&lt;p&gt;Dav, the link on image above seems to be broken now. The Japanese error message says something like &amp;quot;this type of link method is not permitted&amp;quot;.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Dav Coleman commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f594970b#comment-6a00d834581abf69e201157202f594970b</link>
+			<dc:creator>Dav Coleman</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f594970b#comment-6a00d834581abf69e201157202f594970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:55 -0700</pubDate>
+			<description>&lt;p&gt;Hey guys, thanks for the kinds words and info.&lt;/p&gt;
+
+&lt;p&gt;Manne, it is basically just a hack that is using that java GPS-info-extractor thing I mentioned in the post. I&amp;#39;m calling it from blogpost.pl, the script I wrote that is part of the sytem which tuns emails from Mie&amp;#39;s cellphone into a blog post. The source for blogpost.pl is available, just search on it, it&amp;#39;s in one of my entries. I also posted the cgi scripts actually set up the map page here.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Manne commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f590970b#comment-6a00d834581abf69e201157202f590970b</link>
+			<dc:creator>Manne</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f590970b#comment-6a00d834581abf69e201157202f590970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:54 -0700</pubDate>
+			<description>&lt;p&gt;This is seriously cool. I had no idea JPEGs could store such information. Is it a special feature of the phone Mie is using, to add that data to the photos, or is it using some sort of add-on? I&amp;#39;d love to have it for my Nokia 7650.&lt;/p&gt;
+
+&lt;p&gt;Also: is it possible to have a look at the perl-script you are mentioning? At the moment I email pictures from my phone to the web using a perl-script of my own to another publishing system than Movable Type. Would be neat to be able to send to MT as well.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Shaun commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f586970b#comment-6a00d834581abf69e201157202f586970b</link>
+			<dc:creator>Shaun</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f586970b#comment-6a00d834581abf69e201157202f586970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:54 -0700</pubDate>
+			<description>&lt;p&gt;www.multimap.com is good for here in Europe, BTW.  I&amp;#39;m not sure about how it works with GPS coordinates though.  Anyway, this is totally rad.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>chriskk commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f581970b#comment-6a00d834581abf69e201157202f581970b</link>
+			<dc:creator>chriskk</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f581970b#comment-6a00d834581abf69e201157202f581970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:54 -0700</pubDate>
+			<description>&lt;p&gt;I found this a couple of days ago and remembered UltraBob&amp;#39;s neighborhood project. Kewl work w/ Mie&amp;#39;s moblog!&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://mapserver.gis.umn.edu/&quot; rel=&quot;nofollow&quot;&gt;http://mapserver.gis.umn.edu/&lt;/a&gt;&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>sean commented on &#39;gps tagged jpegs&#39;</title>
+			<link>https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f57f970b#comment-6a00d834581abf69e201157202f57f970b</link>
+			<dc:creator>sean</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/05/gps-tagged-jpegs.html?cid=6a00d834581abf69e201157202f57f970b#comment-6a00d834581abf69e201157202f57f970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:54 -0700</pubDate>
+			<description>&lt;p&gt;Very nice!  Location-tagged media -- this is the motherlode..&lt;/p&gt;
+
+&lt;p&gt;(But there&amp;#39;s no image in that entry.. and it says &amp;quot;if you click on the image above...&amp;quot;)&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

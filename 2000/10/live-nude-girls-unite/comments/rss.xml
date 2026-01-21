@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on Live Nude Girls; Unite!</title>
+		<link>https://www.akuaku.org/2000/10/live-nude-girls-unite.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2000/10/live-nude-girls-unite/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:35:01 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>BTHacker commented on &#39;Live Nude Girls; Unite!&#39;</title>
+			<link>https://www.akuaku.org/2000/10/live-nude-girls-unite.html?cid=6a00d834581abf69e20115710e58fb970c#comment-6a00d834581abf69e20115710e58fb970c</link>
+			<dc:creator>BTHacker</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2000/10/live-nude-girls-unite.html?cid=6a00d834581abf69e20115710e58fb970c#comment-6a00d834581abf69e20115710e58fb970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:01 -0700</pubDate>
+			<description>&lt;p&gt;Hi,&lt;br /&gt;
+It is really nice information there. I am having a BT evm board terminated on my serial port and I am trying to make a client RFCOMM connection to my laptop. I am able to get the connection URL with btspp://where:channel nr; parameters from my laptop  but I couldnt open the StreamConnector to make a channel. It would be very helpfull if someone can post any updates if they had tried any thing like that before. I would appreciate if you could post your code my email is saviodomnic@yahoo.com.&lt;/p&gt;
+
+&lt;p&gt;thanks in advance&lt;br /&gt;
+D&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

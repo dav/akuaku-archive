@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on in_place_editor_field and blank values</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on in_place_editor_field and blank values" href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="in_place_editor_field and blank values" href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:27Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values/comments/atom.xml/</id>
+    
+		<entry>
+			<title>doppler commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="Nothing suggested in this thread worked for me (Rails 2.0.2) but after much hair-pulling, I had an AHA! moment. I..." href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e55a9970c#comment-6a00d834581abf69e20115710e55a9970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e55a9970c</id>
+			<published>2009-07-14T13:34:29Z</published>
+			<updated>2009-07-14T13:34:29Z</updated>
+			<author>
+				<name>doppler</name>
+                
+			</author>
+			<summary>Nothing suggested in this thread worked for me (Rails 2.0.2) but after much hair-pulling, I had an AHA! moment. I...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;Nothing suggested in this thread worked for me (Rails 2.0.2) but after much hair-pulling, I had an AHA! moment. I put a bit of CSS at the top of my template:&lt;/p&gt;
+
+&lt;p&gt;&lt;br /&gt;
+	.in_place_editor_field:after {&lt;br /&gt;
+		content: url(/images/edit_entry_12.png)&lt;br /&gt;
+	}&lt;/p&gt;
+
+&lt;p&gt;&lt;br /&gt;
+Basically, CSS dynamically inserts the a small image into the , giving you something to click on when the  is otherwise empty. You can also use &amp;quot;content:&amp;#39;some text&amp;#39;&amp;quot; instead of an image, but that looks ugly.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>joe commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="mkezys: I had the same problem. Turns out the implementation of value() in the post is incorrect. It should be..." href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e559c970c#comment-6a00d834581abf69e20115710e559c970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e559c970c</id>
+			<published>2009-07-14T13:34:29Z</published>
+			<updated>2009-07-14T13:34:29Z</updated>
+			<author>
+				<name>joe</name>
+                <uri>http://bostonsteamer.livejournal.com</uri>
+			</author>
+			<summary>mkezys: I had the same problem. Turns out the implementation of value() in the post is incorrect. It should be...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;mkezys:  I had the same problem.  Turns out the implementation of value() in the post is incorrect.  It should be&lt;/p&gt;
+
+&lt;p&gt;def value(object)&lt;/p&gt;
+
+&lt;p&gt;not&lt;/p&gt;
+
+&lt;p&gt;def value&lt;/p&gt;
+
+&lt;p&gt;Cussen&amp;#39;s comment above has it defined correctly. That&amp;#39;s why you get the &amp;quot;wrong number of args&amp;quot; error&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>mkezys commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="Does not work for me, i get following error: wrong number of arguments (1 for 0) Extracted source (around line..." href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e5588970c#comment-6a00d834581abf69e20115710e5588970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5588970c</id>
+			<published>2009-07-14T13:34:29Z</published>
+			<updated>2009-07-14T13:34:29Z</updated>
+			<author>
+				<name>mkezys</name>
+                
+			</author>
+			<summary>Does not work for me, i get following error: wrong number of arguments (1 for 0) Extracted source (around line...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;Does not work for me, i get following error:&lt;/p&gt;
+
+&lt;p&gt;wrong number of arguments (1 for 0)&lt;br /&gt;
+Extracted source (around line #87):&lt;br /&gt;
+...&lt;br /&gt;
+87:                                   &lt;br /&gt;
+...&lt;/p&gt;
+
+&lt;p&gt;#{RAILS_ROOT}/lib/extensions.rb:16:in `in_place_editor_field&amp;#39;&lt;/p&gt;
+
+&lt;p&gt;in extensions.rb i have at this line:&lt;/p&gt;
+
+&lt;p&gt;      tag.to_content_tag(tag_options.delete(:tag), tag_options) +&lt;/p&gt;
+
+&lt;p&gt;Same if I change this line to:&lt;br /&gt;
+      tag.to_content_tag(tag_options.delete(:tag), tag_options) + in_place_editor(tag_options[:id], in_place_editor_options)&lt;br /&gt;
+or&lt;br /&gt;
+      tag.to_content_tag(tag_options.delete(:tag), tag_options)&lt;/p&gt;
+
+&lt;p&gt;What could be the problem?&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Cussen commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="For 1.2.2 ActionView::Helpers::InstanceTag.class_eval do attr_writer :nil_content_replacement def value(object) unless object.nil? v = object.send(@method_name) if @nil_content_replacement.nil? return v else (v.nil? ||..." href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e5584970c#comment-6a00d834581abf69e20115710e5584970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5584970c</id>
+			<published>2009-07-14T13:34:29Z</published>
+			<updated>2009-07-14T13:34:29Z</updated>
+			<author>
+				<name>Cussen</name>
+                
+			</author>
+			<summary>For 1.2.2 ActionView::Helpers::InstanceTag.class_eval do attr_writer :nil_content_replacement def value(object) unless object.nil? v = object.send(@method_name) if @nil_content_replacement.nil? return v else (v.nil? ||...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;For 1.2.2&lt;/p&gt;
+
+&lt;p&gt;&lt;br /&gt;
+  ActionView::Helpers::InstanceTag.class_eval do&lt;br /&gt;
+    attr_writer :nil_content_replacement&lt;/p&gt;
+
+&lt;p&gt;    def value(object)&lt;br /&gt;
+      unless object.nil?&lt;br /&gt;
+        v = object.send(@method_name)&lt;br /&gt;
+        if @nil_content_replacement.nil?&lt;br /&gt;
+          return v&lt;br /&gt;
+        else&lt;br /&gt;
+          (v.nil? || v.to_s.strip==&amp;#39;&amp;#39;) ? @nil_content_replacement : v&lt;br /&gt;
+        end&lt;br /&gt;
+      end&lt;br /&gt;
+    end&lt;br /&gt;
+  end&lt;br /&gt;
+&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>deezzer commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="this code no longer works with rails 1.2.2...does anyone have a patch?" href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e5580970c#comment-6a00d834581abf69e20115710e5580970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5580970c</id>
+			<published>2009-07-14T13:34:29Z</published>
+			<updated>2009-07-14T13:34:29Z</updated>
+			<author>
+				<name>deezzer</name>
+                
+			</author>
+			<summary>this code no longer works with rails 1.2.2...does anyone have a patch?</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;this code no longer works with rails 1.2.2...does anyone have a patch?&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>rjb commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="Hey Julian, I am sure you figured this out, but for others, like myself, who did not &quot;get&quot; what to..." href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e557e970c#comment-6a00d834581abf69e20115710e557e970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e557e970c</id>
+			<published>2009-07-14T13:34:29Z</published>
+			<updated>2009-07-14T13:34:29Z</updated>
+			<author>
+				<name>rjb</name>
+                
+			</author>
+			<summary>Hey Julian, I am sure you figured this out, but for others, like myself, who did not &quot;get&quot; what to...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;Hey Julian, I am sure you figured this out, but for others, like myself, who did not &amp;quot;get&amp;quot; what to do with jfoxny&amp;#39;s addition right off the bat, all you need to do is add the :empty_text parameter to the in_place_edit_for call in your controller...&lt;br /&gt;
+class UsersController  &amp;#39;...&amp;#39;&lt;br /&gt;
+end&lt;/p&gt;
+
+&lt;p&gt;His snippet also lives within the extension class. I hope this helps... only a month late :)&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Julian Guppy commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="I am also trying to do this in_place_edit and have also found that after it is blanked and updated the..." href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e5574970c#comment-6a00d834581abf69e20115710e5574970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5574970c</id>
+			<published>2009-07-14T13:34:28Z</published>
+			<updated>2009-07-14T13:34:28Z</updated>
+			<author>
+				<name>Julian Guppy</name>
+                <uri>http://www.webdudes.co.uk</uri>
+			</author>
+			<summary>I am also trying to do this in_place_edit and have also found that after it is blanked and updated the...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;I am also trying to do this in_place_edit and have also found that after it is blanked and updated the field becomes unclickable. I tried jfoxny code but couldn&amp;#39;t get it to work. jfoxny can you post an example of it being used... or where you placed this snippet also inside extensions.rb? &lt;/p&gt;
+
+&lt;p&gt;Julian (not a noob, but not an expert either)&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>jfoxny commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="This solution worked well, sans one issue. When using in_place_edit_for any field whose value was cleared by the edit would..." href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e5563970c#comment-6a00d834581abf69e20115710e5563970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5563970c</id>
+			<published>2009-07-14T13:34:28Z</published>
+			<updated>2009-07-14T13:34:28Z</updated>
+			<author>
+				<name>jfoxny</name>
+                
+			</author>
+			<summary>This solution worked well, sans one issue. When using in_place_edit_for any field whose value was cleared by the edit would...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;This solution worked well, sans one issue.  When using in_place_edit_for any field whose value was cleared by the edit would no longer be editable.  So, I cracked open the code and made use of the (unused) options parameter to pass in a value to be used when the update results in an empty value.  The new parameter is :empty_text.  Here&amp;#39;s the code:&lt;/p&gt;
+
+&lt;p&gt;&lt;br /&gt;
+  ActionController::Macros::InPlaceEditing::ClassMethods.class_eval do &lt;br /&gt;
+    def in_place_edit_for(object, attribute, options = {})&lt;br /&gt;
+      define_method(&amp;quot;set_#{object}_#{attribute}&amp;quot;) do&lt;br /&gt;
+        @item = object.to_s.camelize.constantize.find(params[:id])&lt;br /&gt;
+        @item.update_attribute(attribute, params[:value])&lt;br /&gt;
+        display_value = params[:value].empty? &amp;amp;&amp;amp; options[:empty_text] ? options[:empty_text] : @item.send(attribute)&lt;br /&gt;
+        render :text =&amp;gt; display_value&lt;br /&gt;
+      end&lt;br /&gt;
+    end&lt;br /&gt;
+  end&lt;br /&gt;
+&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Matteo Vaccari commented on &#39;in_place_editor_field and blank values&#39;</title>
+			<link rel="alternate" type="text/html" title="It works perfectly. You should submit this to the dev team!" href="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html?cid=6a00d834581abf69e20115710e5547970c#comment-6a00d834581abf69e20115710e5547970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5547970c</id>
+			<published>2009-07-14T13:34:28Z</published>
+			<updated>2009-07-14T13:34:28Z</updated>
+			<author>
+				<name>Matteo Vaccari</name>
+                <uri>http://matteo.vaccari.name/</uri>
+			</author>
+			<summary>It works perfectly. You should submit this to the dev team!</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/08/in_place_editor_field-and-blank-values.html">&lt;p&gt;It works perfectly.  You should submit this to the dev team!&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

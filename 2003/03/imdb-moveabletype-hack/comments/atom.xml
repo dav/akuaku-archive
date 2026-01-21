@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on imdb moveabletype hack</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on imdb moveabletype hack" href="https://www.akuaku.org/2003/03/imdb-moveabletype-hack/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="imdb moveabletype hack" href="https://www.akuaku.org/2003/03/imdb-moveabletype-hack.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:35Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2003/03/imdb-moveabletype-hack/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Dav commented on &#39;imdb moveabletype hack&#39;</title>
+			<link rel="alternate" type="text/html" title="Just for reference, this is what I sent Skip before I realized he already fixed it (just in case anyone..." href="https://www.akuaku.org/2003/03/imdb-moveabletype-hack.html?cid=6a00d834581abf69e201157202f9ea970b#comment-6a00d834581abf69e201157202f9ea970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f9ea970b</id>
+			<published>2009-07-14T13:34:35Z</published>
+			<updated>2009-07-14T13:34:35Z</updated>
+			<author>
+				<name>Dav</name>
+                <uri>http://www.danger-island.com/~dav/writeon/</uri>
+			</author>
+			<summary>Just for reference, this is what I sent Skip before I realized he already fixed it (just in case anyone...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/03/imdb-moveabletype-hack.html">&lt;p&gt;Just for reference, this is what I sent Skip before I realized he already fixed it (just in case anyone else has similar issue):&lt;/p&gt;
+
+&lt;p&gt;&lt;br /&gt;
+The module IMDB.pm needs to be under&lt;br /&gt;
+/usr/share/Blog/extlib&lt;br /&gt;
+and in the Dav/MT subdirectory&lt;/p&gt;
+
+&lt;p&gt;So it would be like this:&lt;/p&gt;
+
+&lt;p&gt;/usr/share/Blog/extlib/Dav/MT/IMDB.pm&lt;/p&gt;
+
+&lt;p&gt;you probably need to&lt;br /&gt;
+mkdir -p /usr/share/Blog/extlib/Dav/MT&lt;br /&gt;
+cp IMDB.pm /usr/share/Blog/extlib/Dav/MT/&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Skip Stone commented on &#39;imdb moveabletype hack&#39;</title>
+			<link rel="alternate" type="text/html" title="Nevermind I got it to work. Thanks for the plug in...." href="https://www.akuaku.org/2003/03/imdb-moveabletype-hack.html?cid=6a00d834581abf69e201157202f9e6970b#comment-6a00d834581abf69e201157202f9e6970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f9e6970b</id>
+			<published>2009-07-14T13:34:35Z</published>
+			<updated>2009-07-14T13:34:35Z</updated>
+			<author>
+				<name>Skip Stone</name>
+                <uri>http://www.absolute-zero.com</uri>
+			</author>
+			<summary>Nevermind I got it to work. Thanks for the plug in....</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/03/imdb-moveabletype-hack.html">&lt;p&gt;Nevermind I got it to work.  Thanks for the plug in....&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Skip Stone commented on &#39;imdb moveabletype hack&#39;</title>
+			<link rel="alternate" type="text/html" title="Dav.... I followed your instructions and I am getting this error message when I click on the booklets.... Can&#39;t locate..." href="https://www.akuaku.org/2003/03/imdb-moveabletype-hack.html?cid=6a00d834581abf69e201157202f9e5970b#comment-6a00d834581abf69e201157202f9e5970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f9e5970b</id>
+			<published>2009-07-14T13:34:35Z</published>
+			<updated>2009-07-14T13:34:35Z</updated>
+			<author>
+				<name>Skip Stone</name>
+                <uri>http://www.absolute-zero.com</uri>
+			</author>
+			<summary>Dav.... I followed your instructions and I am getting this error message when I click on the booklets.... Can&#39;t locate...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/03/imdb-moveabletype-hack.html">&lt;p&gt;Dav.... I followed your instructions and I am getting this error message when I click on the booklets....&lt;/p&gt;
+
+&lt;p&gt;Can&amp;#39;t locate Dav/MT/IMDB.pm in @INC (@INC contains: ../lib plugins /usr/share/Blog/extlib /usr/share/Blog/lib /usr/lib/perl5/5.8.0/i386-linux-thread-multi /usr/lib/perl5/5.8.0 /usr/lib/perl5/site_perl/5.8.0/i386-linux-thread-multi /usr/lib/perl5/site_perl/5.8.0 /usr/lib/perl5/site_perl /usr/lib/perl5/vendor_perl/5.8.0/i386-linux-thread-multi /usr/lib/perl5/vendor_perl/5.8.0 /usr/lib/perl5/vendor_perl .) at /usr/share/Blog/lib/MT/App/CMS.pm line 639. &lt;/p&gt;
+
+&lt;p&gt;Any help?&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

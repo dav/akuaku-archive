@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on Understanding Aspect Oriented Programming</title>
+		<link>https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:33:52 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Toni Tran commented on &#39;Understanding Aspect Oriented Programming&#39;</title>
+			<link>https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming.html?cid=6a00d834581abf69e20115710e5081970c#comment-6a00d834581abf69e20115710e5081970c</link>
+			<dc:creator>Toni Tran</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/06/understanding-aspect-oriented-programming.html?cid=6a00d834581abf69e20115710e5081970c#comment-6a00d834581abf69e20115710e5081970c</guid>
+			<pubDate>Tue, 14 Jul 2009 06:33:53 -0700</pubDate>
+			<description>&lt;p&gt;Hey, I&amp;#39;ve been reading up on blogging, and it&amp;#39;s quite interesting.  I saw some sites on how to begin, but wanted to know, did you create your own blogging program or did you use something already created?  You and Sean&amp;#39;s.  I&amp;#39;m interested in blogging, how do I create my own, without having to use someone else&amp;#39;s program (so they don&amp;#39;t have access/control to my site)?&lt;/p&gt;
+
+&lt;p&gt;Thanks for the any info you can give me.  Plus - have a great time with Mie!&lt;/p&gt;
+
+&lt;p&gt;PS - Ellen and I are looking into creating our own spa software.  I can give you some sites that show the elements we&amp;#39;re interested in and what we&amp;#39;d want it to do.  Her brother is a programmer and says it would be easy to create the program we want and he&amp;#39;d do it for us for free, but if you could do it, we&amp;#39;d be willing to barter services, then we can give you and Mie services at our spa.  Imagine getting your foot massaged, getting a back massage and even regular facials for you and Mie.  Think about it and let&amp;#39;s talk when you get back (if you have time).  See ya soon.&lt;/p&gt;
+
+&lt;p&gt;TLo&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

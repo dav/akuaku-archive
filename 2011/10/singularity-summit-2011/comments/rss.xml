@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on Singularity Summit 2011</title>
+		<link>https://www.akuaku.org/2011/10/singularity-summit-2011.html</link>
+		<description>The Singularity Summit is an annual event put on by the Singularity Institute (&quot;bring[ing] rational analysis and rational strategy to the challenges facing humanity as we develop cognitive technologies that will exceed the current upper bounds on human intelligence&quot;). In a nutshell, it can be rationally conceived that in humanity&#39;s near future artifical intelligence will be created that is smarter than us, and after that, all bets are off, hence the &quot;singularity&quot;. You might say to yourself, just like surely there are some scientists making sure we don&#39;t get hit by a giant asteroid or that some bioweapon doesn&#39;t decimate the planet, surely there are some scientists or policy thinkers out there who are considering that and preparing for it, just in case, to make sure we don&#39;t end up in some Terminator-esque dystopia. These are those scientists and thinkers.
+
+The following is my brief recap of the event.</description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2011/10/singularity-summit-2011/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Sun, 16 Oct 2011 06:05:40 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	</channel>
+</rss>
+
+<!-- ph=1 -->

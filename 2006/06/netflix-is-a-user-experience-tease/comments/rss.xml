@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on Netflix is a User Experience Tease</title>
+		<link>https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Sep 2010 12:10:01 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Georgia Lynn commented on &#39;Netflix is a User Experience Tease&#39;</title>
+			<link>https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html?cid=6a00d834581abf69e20133f435a750970b#comment-6a00d834581abf69e20133f435a750970b</link>
+			<dc:creator>Georgia Lynn</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html?cid=6a00d834581abf69e20133f435a750970b#comment-6a00d834581abf69e20133f435a750970b</guid>
+			<pubDate>Tue, 14 Sep 2010 12:10:01 -0700</pubDate>
+			<description>&lt;p&gt;&lt;br /&gt;
+        &lt;p&gt;If you like Christopher Walken, you might like Scotland, Pa. Maybe you&amp;#39;ve seen it?&lt;/p&gt;&lt;br /&gt;
+      &lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>mikepop commented on &#39;Netflix is a User Experience Tease&#39;</title>
+			<link>https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html?cid=6a00d834581abf69e20133f435a74f970b#comment-6a00d834581abf69e20133f435a74f970b</link>
+			<dc:creator>mikepop</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html?cid=6a00d834581abf69e20133f435a74f970b#comment-6a00d834581abf69e20133f435a74f970b</guid>
+			<pubDate>Tue, 14 Sep 2010 12:10:01 -0700</pubDate>
+			<description>&lt;p&gt;It seems like they could offer a generic advanced search option with drop down boxes (and maybe a sample record to give you an idea of what is in the fields):&lt;/p&gt;
+
+&lt;p&gt;if [field] [operand] (user entered string)&lt;/p&gt;
+
+&lt;p&gt;{option to construct another condition and link with and/or}&lt;/p&gt;
+
+&lt;p&gt;and if you did something invalid (if production cost less than Uma Thurman) it can just tell you to take your sorry ass back to basic search&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

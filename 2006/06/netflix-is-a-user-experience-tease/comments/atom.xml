@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Netflix is a User Experience Tease</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Netflix is a User Experience Tease" href="https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Netflix is a User Experience Tease" href="https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2010-09-14T19:10:01Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Georgia Lynn commented on &#39;Netflix is a User Experience Tease&#39;</title>
+			<link rel="alternate" type="text/html" title="If you like Christopher Walken, you might like Scotland, Pa. Maybe you&#39;ve seen it?" href="https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html?cid=6a00d834581abf69e20133f435a750970b#comment-6a00d834581abf69e20133f435a750970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20133f435a750970b</id>
+			<published>2010-09-14T19:10:01Z</published>
+			<updated>2010-09-14T19:10:01Z</updated>
+			<author>
+				<name>Georgia Lynn</name>
+                
+			</author>
+			<summary>If you like Christopher Walken, you might like Scotland, Pa. Maybe you&#39;ve seen it?</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html">&lt;p&gt;&lt;br /&gt;
+        &lt;p&gt;If you like Christopher Walken, you might like Scotland, Pa. Maybe you&amp;#39;ve seen it?&lt;/p&gt;&lt;br /&gt;
+      &lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>mikepop commented on &#39;Netflix is a User Experience Tease&#39;</title>
+			<link rel="alternate" type="text/html" title="It seems like they could offer a generic advanced search option with drop down boxes (and maybe a sample record..." href="https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html?cid=6a00d834581abf69e20133f435a74f970b#comment-6a00d834581abf69e20133f435a74f970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20133f435a74f970b</id>
+			<published>2010-09-14T19:10:01Z</published>
+			<updated>2010-09-14T19:10:01Z</updated>
+			<author>
+				<name>mikepop</name>
+                
+			</author>
+			<summary>It seems like they could offer a generic advanced search option with drop down boxes (and maybe a sample record...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2006/06/netflix-is-a-user-experience-tease.html">&lt;p&gt;It seems like they could offer a generic advanced search option with drop down boxes (and maybe a sample record to give you an idea of what is in the fields):&lt;/p&gt;
+
+&lt;p&gt;if [field] [operand] (user entered string)&lt;/p&gt;
+
+&lt;p&gt;{option to construct another condition and link with and/or}&lt;/p&gt;
+
+&lt;p&gt;and if you did something invalid (if production cost less than Uma Thurman) it can just tell you to take your sorry ass back to basic search&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

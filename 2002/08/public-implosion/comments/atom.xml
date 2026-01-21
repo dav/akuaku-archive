@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on Public Implosion</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on Public Implosion" href="https://www.akuaku.org/2002/08/public-implosion/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="Public Implosion" href="https://www.akuaku.org/2002/08/public-implosion.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:52Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2002/08/public-implosion/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Dav commented on &#39;Public Implosion&#39;</title>
+			<link rel="alternate" type="text/html" title="Oh it&#39;s all true. Yeah, really makes my life seem pretty uncomplicated too." href="https://www.akuaku.org/2002/08/public-implosion.html?cid=6a00d834581abf69e20115710e506a970c#comment-6a00d834581abf69e20115710e506a970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e506a970c</id>
+			<published>2009-07-14T13:33:52Z</published>
+			<updated>2009-07-14T13:33:52Z</updated>
+			<author>
+				<name>Dav</name>
+                
+			</author>
+			<summary>Oh it&#39;s all true. Yeah, really makes my life seem pretty uncomplicated too.</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2002/08/public-implosion.html">&lt;p&gt;Oh it&amp;#39;s all true. Yeah, really makes my life seem pretty uncomplicated too.&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>Jade commented on &#39;Public Implosion&#39;</title>
+			<link rel="alternate" type="text/html" title="hahaha! my life isn&#39;t as f***ed up as I thought (if this is true). In any event, comedy!" href="https://www.akuaku.org/2002/08/public-implosion.html?cid=6a00d834581abf69e20115710e5063970c#comment-6a00d834581abf69e20115710e5063970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5063970c</id>
+			<published>2009-07-14T13:33:52Z</published>
+			<updated>2009-07-14T13:33:52Z</updated>
+			<author>
+				<name>Jade</name>
+                <uri>http://jadediva.blogspot.com</uri>
+			</author>
+			<summary>hahaha! my life isn&#39;t as f***ed up as I thought (if this is true). In any event, comedy!</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2002/08/public-implosion.html">&lt;p&gt;hahaha! my life isn&amp;#39;t as f***ed up as I thought (if this is true). In any event, comedy!&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

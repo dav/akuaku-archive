@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on anim_gif_filter.pl</title>
+		<link>https://www.akuaku.org/2003/04/anim_gif_filterpl.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2003/04/anim_gif_filterpl/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:34:45 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Dav commented on &#39;anim_gif_filter.pl&#39;</title>
+			<link>https://www.akuaku.org/2003/04/anim_gif_filterpl.html?cid=6a00d834581abf69e201157202faf7970b#comment-6a00d834581abf69e201157202faf7970b</link>
+			<dc:creator>Dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/04/anim_gif_filterpl.html?cid=6a00d834581abf69e201157202faf7970b#comment-6a00d834581abf69e201157202faf7970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:45 -0700</pubDate>
+			<description>&lt;p&gt;You don&amp;#39;t incorporate it directly into the sidekick, you have to use it as part of an email processing system that you email to from your sidekick...&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Jamerican commented on &#39;anim_gif_filter.pl&#39;</title>
+			<link>https://www.akuaku.org/2003/04/anim_gif_filterpl.html?cid=6a00d834581abf69e201157202faf4970b#comment-6a00d834581abf69e201157202faf4970b</link>
+			<dc:creator>Jamerican</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/04/anim_gif_filterpl.html?cid=6a00d834581abf69e201157202faf4970b#comment-6a00d834581abf69e201157202faf4970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:45 -0700</pubDate>
+			<description>&lt;p&gt;How do you incorporate the script into the Sidekick?&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>mie commented on &#39;anim_gif_filter.pl&#39;</title>
+			<link>https://www.akuaku.org/2003/04/anim_gif_filterpl.html?cid=6a00d834581abf69e201157202faed970b#comment-6a00d834581abf69e201157202faed970b</link>
+			<dc:creator>mie</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2003/04/anim_gif_filterpl.html?cid=6a00d834581abf69e201157202faed970b#comment-6a00d834581abf69e201157202faed970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:34:45 -0700</pubDate>
+			<description>&lt;p&gt;mmmm. I get to see the real thing soon! I&amp;#39;m ready to dance some.&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

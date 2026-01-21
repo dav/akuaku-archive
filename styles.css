@@ -1,0 +1,149 @@
+/* Base */
+@import url(../static.typepad.com/.shared/themes/common/base-weblog.css);
+
+@import url(../static.typepad.com/.shared/themes/common/bxslider.css);
+@import url(../static.typepad.com/.shared/css/widgets.css);
+@import url(../static.typepad.com/.shared/themes/common/recentpostsfancy.css);
+
+/* Tip Jar */
+@import url(../static.typepad.com/.shared/themes/common/tipjar.css);
+
+/* Portal */
+
+
+/* Theme */
+@import url(../static.typepad.com/.shared/themes/vox/cityscape-sf/screen.css);
+
+
+
+
+
+
+/* Custom CSS */
+body {
+  background: #CCFF99 url(http://akuaku.org/css_images/bamboo.jpg) repeat-x scroll 0 0;
+  font-family:Tahoma,Verdana,Helvetica,Arial;
+  font-size:1em;
+  text-align:center;
+}
+
+#banner {
+  background: none;
+  background-color:#CCFF99;
+  opacity:0.8;
+  width: 990px;
+}
+
+#nav {
+  width: 990px;
+}
+
+#nav .nav-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#nav .nav-list:after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+#nav .nav-list-item {
+  float: left;
+  display: block;
+}
+
+#nav .nav-list-item a {
+  display: block;
+  padding: 6px 10px;
+}
+
+.content-nav {
+  background: none;
+  background-color:#CCFF99;
+  opacity:0.85;
+  width: 767px;
+}
+
+#container {
+  width: 990px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+#container-inner, #pagebody {
+  background-color: transparent;
+  text-align: left;
+}
+
+.date-header {
+  font-size: 18px;
+  text-align: center;
+  color: black;
+}
+
+.date-header a {
+  color: black;
+}
+
+.layout-two-column-left #pagebody-inner {
+  background: transparent;
+}
+
+.layout-two-column-left #alpha {
+  background:transparent url(http://akuaku.org/css_images/box_background.jpg) repeat scroll 0 0;
+  opacity:0.9;
+  text-align:left;
+  width: 200px;
+  border: solid 1px black;
+  float: left;
+}
+
+.layout-two-column-left #beta {
+  width: 770px;
+  float: left;
+}
+
+.entry {
+  padding: 7px;
+  border: 1px solid black;
+  background-color: white;
+  width: 752px;
+}
+
+.entry-type-post img {
+  background-color: #EEE;
+  padding: 3px;
+  border: 1px solid #CCC;
+}
+
+.side_blurb {
+  color:#333300;
+  font-weight:bold;
+  letter-spacing:0.1em;
+  margin:10px auto;
+  padding:2px;
+  text-align:center;
+}
+
+.shifted-image {
+  position: relative;
+  left: -30px;
+}
+
+#gr_custom_widget_1590071256.shifted-image {
+  left: 0;
+}
+
+
+
+
+
+
+/* Books Typelist - Update to base file size and re-size to retain original visual spec */
+.typelist-thumbnailed .typelist-thumbnail img { width: 100px; }
+
+
+/* ph=1 */

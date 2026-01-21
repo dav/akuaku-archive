@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on WiFi in San Diego</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on WiFi in San Diego" href="https://www.akuaku.org/2002/07/wifi-in-san-diego/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="WiFi in San Diego" href="https://www.akuaku.org/2002/07/wifi-in-san-diego.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:52Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2002/07/wifi-in-san-diego/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Blaine commented on &#39;WiFi in San Diego&#39;</title>
+			<link rel="alternate" type="text/html" title="Just got a Compaq laptop with built-in wifi. Want to learn how to properly setup wireless security. Are there any..." href="https://www.akuaku.org/2002/07/wifi-in-san-diego.html?cid=6a00d834581abf69e20115710e5066970c#comment-6a00d834581abf69e20115710e5066970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e5066970c</id>
+			<published>2009-07-14T13:33:52Z</published>
+			<updated>2009-07-14T13:33:52Z</updated>
+			<author>
+				<name>Blaine</name>
+                
+			</author>
+			<summary>Just got a Compaq laptop with built-in wifi. Want to learn how to properly setup wireless security. Are there any...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2002/07/wifi-in-san-diego.html">&lt;p&gt;Just got a Compaq laptop with built-in wifi. Want to learn how to properly setup wireless security.&lt;br /&gt;
+Are there any wireless &amp;quot;clubs&amp;quot; in SD?&lt;br /&gt;
+Thanks,&lt;br /&gt;
+Blaine&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

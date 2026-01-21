@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Comments on freecache.org</title>
+		<link>https://www.akuaku.org/2004/06/freecacheorg.html</link>
+		<description></description>
+		<language>en-us</language>
+		<generator>http://www.typepad.com/</generator>
+		<atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" href="https://www.akuaku.org/2004/06/freecacheorg/comments/rss.xml" type="application/rss+xml" />
+		<docs>http://www.rssboard.org/rss-specification</docs>
+		<lastBuildDate>Tue, 14 Jul 2009 06:35:02 -0700</lastBuildDate>
+		<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+		<item>
+			<title>Dav commented on &#39;freecache.org&#39;</title>
+			<link>https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fca3970b#comment-6a00d834581abf69e201157202fca3970b</link>
+			<dc:creator>Dav</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fca3970b#comment-6a00d834581abf69e201157202fca3970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:02 -0700</pubDate>
+			<description>&lt;p&gt;Good question, Thomas. And it&amp;#39;s answered at the freecache site: &lt;a href=&quot;http://www.archive.org/about/faqs.php#FreeCache&quot; rel=&quot;nofollow&quot;&gt;http://www.archive.org/about/faqs.php#FreeCache&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Why not BitTorrent?&lt;/p&gt;
+
+&lt;p&gt;BitTorrent is good and similar to FreeCache in that it balances download &amp;quot;horizontically&amp;quot;. BitTorrent uses other BitTorrent clients for this balancing; these clients often become un-available after a particular file is not popular anymore. The FreeCache system utilizes permanent FreeCaches that don&amp;#39;t go away (although particular files get flushed out after a while). Unlike BitTorrent, the FreeCache system is transparent to the end-user. No new client or server software is required, and the files do not need to be converted. To offer a file via the FreeCache system, all you need to do is prefix the URL with &lt;a href=&quot;http://freecache.org/&quot; rel=&quot;nofollow&quot;&gt;http://freecache.org/&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;BitTorrent is a w e s o m e and Bram is a genius, but freecache is a worthy addition to the arena.&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Thomas commented on &#39;freecache.org&#39;</title>
+			<link>https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fca0970b#comment-6a00d834581abf69e201157202fca0970b</link>
+			<dc:creator>Thomas</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fca0970b#comment-6a00d834581abf69e201157202fca0970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:02 -0700</pubDate>
+			<description>&lt;p&gt;How does this compare in practice/effectiveness to Bit Torrent?&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://bitconjurer.org/BitTorrent/introduction.html&quot; rel=&quot;nofollow&quot;&gt;http://bitconjurer.org/BitTorrent/introduction.html&lt;/a&gt;&lt;/p&gt;</description>
+		</item>
+		<item>
+			<title>Boris Anthony commented on &#39;freecache.org&#39;</title>
+			<link>https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fc9c970b#comment-6a00d834581abf69e201157202fc9c970b</link>
+			<dc:creator>Boris Anthony</dc:creator> 
+			<guid isPermaLink="true">https://www.akuaku.org/2004/06/freecacheorg.html?cid=6a00d834581abf69e201157202fc9c970b#comment-6a00d834581abf69e201157202fc9c970b</guid>
+			<pubDate>Tue, 14 Jul 2009 06:35:02 -0700</pubDate>
+			<description>&lt;p&gt;Call it a fortuitous coincidence. I saw it just this morning on Seb Paquet&amp;#39;s weblog. :) &lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://radio.weblogs.com/0110772/2004/06/07.html#a1602&quot; rel=&quot;nofollow&quot;&gt;http://radio.weblogs.com/0110772/2004/06/07.html#a1602&lt;/a&gt;&lt;/p&gt;</description>
+		</item>
+	</channel>
+</rss>
+
+<!-- ph=1 -->

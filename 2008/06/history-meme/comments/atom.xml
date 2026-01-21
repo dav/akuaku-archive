@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on History Meme</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on History Meme" href="https://www.akuaku.org/2008/06/history-meme/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="History Meme" href="https://www.akuaku.org/2008/06/history-meme.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:34:35Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2008/06/history-meme/comments/atom.xml/</id>
+    
+		<entry>
+			<title>dav commented on &#39;History Meme&#39;</title>
+			<link rel="alternate" type="text/html" title="Ha, on OS X (and I think most modern unix systems) vi is symlinked to vim. You&#39;re typing 50% more..." href="https://www.akuaku.org/2008/06/history-meme.html?cid=6a00d834581abf69e201157202f9fe970b#comment-6a00d834581abf69e201157202f9fe970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f9fe970b</id>
+			<published>2009-07-14T13:34:36Z</published>
+			<updated>2009-07-14T13:34:36Z</updated>
+			<author>
+				<name>dav</name>
+                <uri>http://dav.vox.com/</uri>
+			</author>
+			<summary>Ha, on OS X (and I think most modern unix systems) vi is symlinked to vim. You&#39;re typing 50% more...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2008/06/history-meme.html">&lt;p&gt;Ha, on OS X (and I think most modern unix systems) vi is symlinked to vim.&lt;/p&gt;
+
+&lt;p&gt;You&amp;#39;re typing 50% more than me to invoke the same utility!&lt;/p&gt;</content>
+		</entry>
+	
+		<entry>
+			<title>jcruelty commented on &#39;History Meme&#39;</title>
+			<link rel="alternate" type="text/html" title="That&#39;s interesting. You use straight vi?! :D amarpai@amarpai:~$ history | awk &#39;{a[$2]++}END{for(i in a){print a[i] &quot; &quot; i}}&#39; | sort..." href="https://www.akuaku.org/2008/06/history-meme.html?cid=6a00d834581abf69e201157202f9f5970b#comment-6a00d834581abf69e201157202f9f5970b" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e201157202f9f5970b</id>
+			<published>2009-07-14T13:34:36Z</published>
+			<updated>2009-07-14T13:34:36Z</updated>
+			<author>
+				<name>jcruelty</name>
+                <uri>http://jcruelty.livejournal.com</uri>
+			</author>
+			<summary>That&#39;s interesting. You use straight vi?! :D amarpai@amarpai:~$ history | awk &#39;{a[$2]++}END{for(i in a){print a[i] &quot; &quot; i}}&#39; | sort...</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2008/06/history-meme.html">&lt;p&gt;That&amp;#39;s interesting.  You use straight vi?! :D&lt;/p&gt;
+
+&lt;p&gt;amarpai@amarpai:~$ history | awk &amp;#39;{a[$2]++}END{for(i in a){print a[i] &amp;quot; &amp;quot; i}}&amp;#39; | sort -rn | head&lt;br /&gt;
+88 svn&lt;br /&gt;
+73 cd&lt;br /&gt;
+57 vim&lt;br /&gt;
+38 make&lt;br /&gt;
+31 rm&lt;br /&gt;
+30 more&lt;br /&gt;
+22 ls&lt;br /&gt;
+22 gvn&lt;br /&gt;
+22 clear&lt;br /&gt;
+17 g4&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->

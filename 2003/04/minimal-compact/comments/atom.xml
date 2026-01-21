@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-us">
+	<title>Comments on minimal compact</title>
+	<subtitle></subtitle>
+	<link rel="self" type="application/atom+xml" title="Comments on minimal compact" href="https://www.akuaku.org/2003/04/minimal-compact/comments/atom.xml" />
+	<link rel="alternate" type="text/html" title="minimal compact" href="https://www.akuaku.org/2003/04/minimal-compact.html"/>
+	<generator uri="http://www.typepad.com/">TypePad</generator>
+	<xhtml:meta xmlns:xhtml="http://www.w3.org/1999/xhtml" name="robots" content="noindex" />
+	<updated>2009-07-14T13:33:45Z</updated>
+	<author>
+		<name>dav</name>
+		<uri>https://www.akuaku.org/</uri>
+	</author>
+	<id>tag:typepad.com,2003:https://www.akuaku.org/2003/04/minimal-compact/comments/atom.xml/</id>
+    
+		<entry>
+			<title>Brian Marston commented on &#39;minimal compact&#39;</title>
+			<link rel="alternate" type="text/html" title="Thanks for stopping by The Commonspace while you were in St. Louis! Brian President, The Commonspace" href="https://www.akuaku.org/2003/04/minimal-compact.html?cid=6a00d834581abf69e20115710e4f3f970c#comment-6a00d834581abf69e20115710e4f3f970c" />
+			<id>tag:typepad.com,2003:6a00d834581abf69e20115710e4f3f970c</id>
+			<published>2009-07-14T13:33:45Z</published>
+			<updated>2009-07-14T13:33:45Z</updated>
+			<author>
+				<name>Brian Marston</name>
+                <uri>http://www.thecommonspace.org/</uri>
+			</author>
+			<summary>Thanks for stopping by The Commonspace while you were in St. Louis! Brian President, The Commonspace</summary>
+			<content type="html" xml:base="https://www.akuaku.org/2003/04/minimal-compact.html">&lt;p&gt;Thanks for stopping by The Commonspace while you were in St. Louis!&lt;/p&gt;
+
+&lt;p&gt;Brian&lt;br /&gt;
+President, The Commonspace&lt;/p&gt;</content>
+		</entry>
+	
+</feed>
+
+<!-- ph=1 -->
